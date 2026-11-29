@@ -1,58 +1,78 @@
 Source: BBC World
-Headline: Spanish PM and rivals rally supporters in final pitch for votes
-Summary: Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of "betrayal".
+Headline: Israeli leadership rivals discuss differences but no more talks planned, reports say
+Summary: Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the "substantial differences" between them.
 ---
 Source: BBC World
-Headline: Zelensky criticises 'strange' Trump-Putin friendship in BBC interview
-Summary: Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.
+Headline: 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war
+Summary: It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.
 ---
 Source: BBC World
-Headline: Weary of war but with no sign of backing down, Kyiv faces another punishing winter
-Summary: Ukraine settles in for another devastating winter as the questions persists: how will it all end?
+Headline: Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty
+Summary: But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.
 ---
 Source: BBC World
-Headline: 'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged
-Summary: Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.
+Headline: Switzerland votes to ease strict arms export rules
+Summary: The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.
 ---
 Source: BBC World
-Headline: Brazil pushes back on Macron calling its meat 'doped'
-Summary: France's president made the comment while speaking to French farming representatives, months after the EU banned Brazil beef and poultry products.
+Headline: About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say
+Summary: The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.
 ---
 Source: BBC World
-Headline: Prosecutors seek 25-year prison term for 'poison seller' Kenneth Law
-Summary: The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, will be sentenced at a later date.
+Headline: Harry Styles fan injured after falling from balcony at concert
+Summary: Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.
 ---
 Source: BBC World
-Headline: Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza
-Summary: There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.
+Headline: Houthis say they targeted Saudi gas facilities and port of Jeddah
+Summary: The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.
 ---
 Source: NPR World
-Headline: French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault
-Summary: The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts.
+Headline: Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'
+Summary: A joint statement by their parties Sunday said they had discussed "the formation of a national unity government," with "both sides seeking to bridge the substantial differences between them."
 ---
 Source: NPR World
-Headline: As UN Secretary General's last day approaches, search for his replacement continues
-Summary: The UN Secretary General's term ends this year, but the big powers at the UN have been unable to agree on a replacement. UN watchers worry that there will be little time to get up to speed.
+Headline: Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks
+Summary: Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.
 ---
 Source: NPR World
-Headline: Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died
-Summary: Strobe Talbott, a former Time magazine reporter who later served as deputy secretary of state under President Bill Clinton and then headed the Brookings Institution, died Thursday. He was 80.
+Headline: Spaniards vote in contentious election that could see far-right gains
+Summary: Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.
 ---
 Source: NPR World
-Headline: Congo Ebola outbreak reaches 12,000 cases as some responders evacuate
-Summary: As the fast-moving outbreak continues to spread in eastern Congo, fighting between rebels and the army is disrupting efforts to contain the spread of the disease.
+Headline: Why Spain's upcoming election matters to the world
+Summary: Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.
 ---
 Source: NPR World
-Headline: North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture
-Summary: Leader Kim Jong Un reportedly visited facilities that produce nuclear ingredients and called for building more nuclear weapons to cope with threats from the U.S. and South Korea.
+Headline: Taiwan's local elections could have big impact on geopolitics across the region
+Summary: While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.
 ---
 Source: NPR World
-Headline: Storms disrupt Thanksgiving travel. And, FCC violated ABC's free speech, judge says
-Summary: The East Coast's weather is a major concern this holiday, as it could lead to coastal flooding. And, the judge says the FCC can't punish ABC for satire Trump doesn't like.
+Headline: An explosion at a school in eastern Afghanistan kills 10, wounds 110
+Summary: Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.
 ---
 Source: NPR World
-Headline: How American Thanksgiving took root — and evolved — in Liberia
-Summary: The first settlers of Liberia were African Americans who brought along the holiday of Thanksgiving — which has evolved to reflect the history and identity of this new nation.
+Headline: Sudan's lost generation: War is stealing the childhood of millions
+Summary: Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.
+---
+Source: NPR Politics
+Headline: Politics chat: Is a new era of bipartisanship dawning in Congress?
+Summary: Nvidia's CEO Jensen Huang faces tough questions from lawmakers this week. And will some Republicans back Democrats who want to blunt President Trump's tariffs?
+---
+Source: NPR Politics
+Headline: 5 ways states could expand voting access after Democrats' election gains
+Summary: Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.
+---
+Source: NPR Politics
+Headline: Spaniards vote in contentious election that could see far-right gains
+Summary: Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.
+---
+Source: NPR Politics
+Headline: Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list
+Summary: We look at President Trump's messaging over Thanksgiving, as well as what Congress can get done before the holidays.
+---
+Source: NPR Politics
+Headline: New wave of Democratic attorneys general may reshape the justice system
+Summary: The Democratic victories could have major effects for what alleged crimes are investigated, lawsuits filed and court cases heard across the U.S.
 ---
 Source: NPR Politics
 Headline: With Abbott out, what does the future look like for data centers in Texas?
@@ -61,24 +81,4 @@ Summary: Texas has been one of the most welcoming states for data centers, but t
 Source: NPR Politics
 Headline: Postmortem of AI ads
 Summary: The data AI companies have been accumulating in this cycle will help serve future ads to hyper-specific audiences.
----
-Source: NPR Politics
-Headline: Trump effectively ended asylum. Advocates look to the Supreme Court to restore it
-Summary: Trump's sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The high court will soon consider whether some shifts deny people due process.
----
-Source: NPR Politics
-Headline: After Democrats' midterm wins, some hope attacks on DEI will ease
-Summary: After the midterms, a Democratic congressman declared that DEI is back. What does Democrats' ascendance portend for diversity initiatives that the Trump administration relentlessly attacked?
----
-Source: NPR Politics
-Headline: Storms disrupt Thanksgiving travel. And, FCC violated ABC's free speech, judge says
-Summary: The East Coast's weather is a major concern this holiday, as it could lead to coastal flooding. And, the judge says the FCC can't punish ABC for satire Trump doesn't like.
----
-Source: NPR Politics
-Headline: Trump administration proposes new tariffs on goods from major U.S. trading partners
-Summary: President Trump's new proposed tariffs are already meeting pushback from Democrats and some free trade advocates.
----
-Source: NPR Politics
-Headline: Sen. Tim Kaine, D-Va., shares why he opposes Trump's proposed tariffs
-Summary: NPR's A Martinez speaks with Virginia Sen. Tim Kaine about the Democrat's opposition to President Trump's new tariffs.
 ---
