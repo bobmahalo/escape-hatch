@@ -1,32 +1,32 @@
 [
   {
-    "headline": "Pakistan Deploys Troops to Saudi Arabia",
-    "event": "Pakistan announced a military troop deployment to Saudi Arabia to bolster national defenses following attacks by Houthi forces.",
-    "context": "Houthi rebels based in Yemen recently launched strikes against Saudi Arabian gas infrastructure and port facilities.",
-    "scope": "The deployment directly impacts defense personnel and regional security operations across Saudi Arabia."
+    "headline": "Conservative Party Wins Spanish Election",
+    "event": "Spain's conservative People's Party won the majority of seats in the national election, causing the incumbent prime minister to step down as party leader.",
+    "context": "The vote follows a period of left-wing governance and aligns with a broader political shift toward right-wing parties across Europe.",
+    "scope": "The outcome affects the governance of Spain's 47 million citizens and impacts legislative priorities within the European Union."
   },
   {
-    "headline": "Switzerland Relaxes Defense Export Restrictions",
-    "event": "Switzerland voted to permit military equipment exports to 36 Western nations currently engaged in active warfare.",
-    "context": "The decision alters long-standing statutory guidelines that strictly limited arms transfers under Swiss neutrality laws.",
-    "scope": "The policy change directly affects international defense procurement across 36 designated Western nations."
+    "headline": "Former Philippine President Trial Begins",
+    "event": "Former Philippine President Rodrigo Duterte pleaded not guilty to crimes against humanity during the opening of his trial at the International Criminal Court.",
+    "context": "The international legal proceedings originate from thousands of extrajudicial deaths recorded during Duterte's presidential war on drugs.",
+    "scope": "The judicial outcome affects global legal precedents for sovereign leaders and families of individuals targeted during the drug campaign."
   },
   {
-    "headline": "Spain Votes in General Election",
-    "event": "Voters across Spain cast ballots in a national parliamentary election to select parliamentary representatives and executive leadership.",
-    "context": "The election was held following years of coalition governance led by Prime Minister Pedro S\u00e1nchez.",
-    "scope": "The election outcome determines government policy for Spain's population of approximately 47 million citizens."
+    "headline": "Kim Jong Un Visits China",
+    "event": "North Korean leader Kim Jong Un arrived in Beijing for a formal state visit with Chinese President Xi Jinping.",
+    "context": "The meeting represents Kim's second diplomatic trip to China within a month to discuss strategic cooperation amid international sanctions.",
+    "scope": "The bilateral discussions influence regional security architectures and diplomatic dynamics across East Asia."
   },
   {
-    "headline": "Taiwan Holds Local Mayoral Elections",
-    "event": "Taiwan completed local elections wherein opposition candidates retained the Taipei mayoralty while the ruling Democratic Progressive Party won secondary districts.",
-    "context": "Municipal election outcomes serve as key indicators of political alignment preceding Taiwan's national presidential race.",
-    "scope": "The distribution of municipal offices directly impacts administrative governance for Taiwan's 23 million residents."
+    "headline": "Estonia Closes Border With Russia",
+    "event": "Estonia suspended all road and pedestrian traffic across its border crossings with Russia for at least six months.",
+    "context": "The government implemented the closure citing national security vulnerabilities along the eastern border of the European Union.",
+    "scope": "The mandate directly restricts transit for cross-border commuters, families, and commercial transport between the two nations."
   },
   {
-    "headline": "Explosion Near Afghan School Kills Ten",
-    "event": "An explosion originating at a mining explosives depot near a school in eastern Afghanistan killed 10 people and injured 110 others.",
-    "context": "Commercial mining operations in the region frequently utilize localized depots to store heavy industrial explosive materials.",
-    "scope": "The event directly affected 120 casualties and the immediate local municipality in eastern Afghanistan."
+    "headline": "Former Syrian General Arrested",
+    "event": "Lebanese law enforcement arrested former Syrian General Bassam al-Hassan on charges of crimes against humanity.",
+    "context": "Al-Hassan was designated a fugitive due to his role in Syrian civil war atrocities and involvement in the kidnapping of an American journalist.",
+    "scope": "The arrest impacts international war crimes prosecutions and law enforcement efforts tracking fugitives from the Syrian conflict."
   }
 ]
