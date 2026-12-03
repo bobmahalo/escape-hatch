@@ -1,84 +1,84 @@
 Source: BBC World
-Headline: Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96
-Summary: Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.
+Headline: Tech companies issue urgent call for advanced security over AI threat
+Summary: Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.
 ---
 Source: BBC World
-Headline: Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine
-Summary: The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.
+Headline: Record-breaking El Niño pushes global temperatures to new heights
+Summary: This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.
 ---
 Source: BBC World
-Headline: US considering new Arctic strategy that would push allies to ramp up security spending
-Summary: It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.
+Headline: Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv
+Summary: The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.
 ---
 Source: BBC World
-Headline: EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea
-Summary: Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.
+Headline: 'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'
+Summary: A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.
 ---
 Source: BBC World
-Headline: China tested a new space-based weapon, Pentagon says
-Summary: The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.
+Headline: Race to form new Israeli governing coalition hit by ultimatum
+Summary: Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.
 ---
 Source: BBC World
-Headline: Several injured in fire at Central African Republic facility housing US-deported migrants
-Summary: Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.
+Headline: Modi's bills to dramatically expand parliament cleared by lawmakers
+Summary: The delimitation bill is considered to be one of India's most significant electoral reforms in decades.
 ---
 Source: BBC World
-Headline: Chinese cuisine gains Unesco cultural heritage status
-Summary: Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.
+Headline: Norway ousts Nobel Peace Prize chair in rare move
+Summary: Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.
+---
+Source: NPR World
+Headline: Greetings from Bahrain, whose ancient fort stands as empires come and go
+Summary: Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an "exceptional example" of nearly 4,500 years of continuous occupation.
+---
+Source: NPR World
+Headline: India's parliament expansion draws scrutiny over gerrymandering, Modi gains
+Summary: The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government assurances of fairness.
+---
+Source: NPR World
+Headline: SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers
+Summary: The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.
+---
+Source: NPR World
+Headline: Marco Rubio says Russia-Ukraine war could spill into other countries
+Summary: Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.
+---
+Source: NPR World
+Headline: 'Crazy' November record heat hit levels not expected until the 2030s
+Summary: Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings "horrifying," "insane" and "crazy."
+---
+Source: NPR World
+Headline: Cubans brave the sea to scavenge goods from a sunken cargo ship
+Summary: The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis.
 ---
 Source: NPR World
 Headline: A bigger Parliament, redrawn districts: What Modi's plan could mean for India
 Summary: The expansion could further shift political influence toward populous northern states, raising concerns about unequal representation.
 ---
-Source: NPR World
-Headline: Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett
-Summary: Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.
----
-Source: NPR World
-Headline: China and North Korea draw closer as Xi and Kim agree to deepen cooperation
-Summary: China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.
----
-Source: NPR World
-Headline: Keeping a car on the road in Gaza has become an extraordinary challenge
-Summary: After more than three years of war, keeping a car on the road in Gaza has become an extraordinary challenge and cost, with drivers turning to cooking oil for fuel and hay to keep their tires inflated.
----
-Source: NPR World
-Headline: Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case
-Summary: Sen. Chuck Schumer has more public support than Sen. Chris Van Hollen ahead of today's secret ballot vote. And, SCOTUS weighs a case on states' rights regarding decisions on semi-automatic weapons.
----
-Source: NPR World
-Headline: The U.N. says it believes Israel may have committed crimes against humanity in Lebanon
-Summary: The U.N. human rights office says it has turned up "reasonable grounds to believe" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.
----
-Source: NPR World
-Headline: Ukrainians adapt to Russian attacks on railway system
-Summary: Since the start of the war, planes can no longer fly in Ukraine so people must rely on trains. Last year, Russia began targeting moving trains in attacks.
+Source: NPR Politics
+Headline: SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers
+Summary: The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.
 ---
 Source: NPR Politics
-Headline: Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett
-Summary: Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.
+Headline: Immigration advocates are turning to an obscure law to try to sue the Trump administration
+Summary: People who say they were harmed by President Trump's immigration crackdown are increasingly turning to an obscure law from the 1940s in hopes of eventually suing the federal government.
 ---
 Source: NPR Politics
-Headline: A proposed rule to cut 6 million people off SNAP stems from this yearslong debate
-Summary: Since his first term, President Trump has sought to restrict a policy that allows millions of people with incomes slightly above the federal eligibility limit to gain access to food benefits.
+Headline: WATCH LIVE: Nvidia CEO Jensen Huang testifies to Senate committee
+Summary: The CEO is facing questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.
 ---
 Source: NPR Politics
-Headline: Supreme Court  tackles its latest gun controversy in test of AR-15-style weapons bans
-Summary: The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights.
+Headline: Trump administration proposes new school lunch rules and a definition of ultraprocessed food
+Summary: The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.
 ---
 Source: NPR Politics
-Headline: Supreme Court justices seem split over fine for a beer-carrying plane in Alaska
-Summary: The Supreme Court heard arguments Tuesday over whether confiscating a plane was an excessive fine for bringing alcohol to a dry village in Alaska.
+Headline: In Supreme Court gun case arguments, no slam dunk for either side
+Summary: The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons.
 ---
 Source: NPR Politics
-Headline: Bill allowing Epstein survivors to sue the Justice Department passes in the House
-Summary: A year after a law compelled the release of millions of files related to Jeffrey Epstein, a second bill that aims to address problems with how those files were released is headed to the Senate.
+Headline: Sen. Elizabeth Warren speaks on Nvidia and Jensen Huang ahead of hearing
+Summary: NPR's Sacha Pfeiffer talks with Sen. Elizabeth Warren, D-Mass., about the Senate Banking Committee's hearing with CEO Jensen Huang.
 ---
 Source: NPR Politics
-Headline: House sends sweeping permitting bill that's split environmentalists to Trump's desk
-Summary: The bill sets out to cut red tape to help speed construction of both clean energy and fossil fuel projects. To do so, it weakens several bedrock environmental and historic preservation laws.
----
-Source: NPR Politics
-Headline: Senate Democrats go with Schumer over Van Hollen for majority leader
-Summary: Maryland's Chris Van Hollen ran against Schumer for the role of majority leader, but in the end the New York Democrat managed to stave off a challenge that was fueled by more progressive Democrats.
+Headline: Second Epstein transparency bill heads to Trump after a unanimous Senate vote
+Summary: The second Epstein transparency bill, which will allow survivors to sue the DOJ, has now passed both chambers of Congress. Now, its future is uncertain as it heads to the president's desk.
 ---

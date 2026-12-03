@@ -1,32 +1,32 @@
 [
   {
-    "headline": "Investor Warren Buffett Dies At 96",
-    "event": "Berkshire Hathaway chief executive Warren Buffett died at the age of 96.",
-    "context": "Buffett managed Berkshire Hathaway for over five decades, becoming one of the world's wealthiest individuals through long-term capital investment.",
-    "scope": "Berkshire Hathaway shareholders, global financial markets, and philanthropic institutions are directly affected."
+    "headline": "Indian Parliament Passes Expansion Legislation",
+    "event": "Indian lawmakers approved a delimitation bill that expands the national parliament and redraws electoral district boundaries.",
+    "context": "The legislation addresses long-standing population growth disparities between northern and southern Indian states.",
+    "scope": "The redistricting alters parliamentary seat allocation for India's 1.4 billion citizens."
   },
   {
-    "headline": "Pentagon Reports China Space Weapon Test",
-    "event": "The United States Department of Defense reported that China tested a new space-based weapon system.",
-    "context": "The United States and China have both pursued military technology capabilities designed for operation in orbital space.",
-    "scope": "Global defense intelligence agencies, satellite operators, and national security planners are affected."
+    "headline": "Global Temperatures Reach Record Highs",
+    "event": "Global average temperatures reached record levels in November during a strong El Ni\u00f1o ocean warming cycle.",
+    "context": "Periodic climate oscillations combined with long-term atmospheric greenhouse gas accumulation drive thermal baseline shifts.",
+    "scope": "The altered weather patterns affect global agricultural outputs, ecosystems, and human populations."
   },
   {
-    "headline": "UN Reports Israeli Violations in Lebanon",
-    "event": "The United Nations human rights office declared reasonable grounds to believe Israel committed war crimes and crimes against humanity during operations in Lebanon.",
-    "context": "The statement follows military operations conducted by Israeli forces in Lebanese territory since March.",
-    "scope": "Diplomatic personnel, international legal tribunals, and residents of affected conflict zones in Lebanon are directly impacted."
+    "headline": "Supreme Court Hears Firearm Ban Case",
+    "event": "The United States Supreme Court heard oral arguments evaluating the constitutionality of state-level bans on semi-automatic rifles.",
+    "context": "The proceeding follows conflicting federal court rulings regarding the scope of second amendment protections for specific firearm categories.",
+    "scope": "The forthcoming judgment applies to firearm manufacturers, state legislatures, and gun owners nationwide."
   },
   {
-    "headline": "US Supreme Court Hears Gun Case",
-    "event": "The United States Supreme Court heard oral arguments regarding state-level bans on AR-15-style semi-automatic rifles.",
-    "context": "The litigation assesses the constitutional balance between state legislative authority and individual rights under the Second Amendment.",
-    "scope": "State governments, firearm manufacturers, legal systems, and gun owners nationwide are directly affected."
+    "headline": "Nvidia CEO Testifies on Microchip Exports",
+    "event": "Nvidia Chief Executive Jensen Huang testified before a United States Senate committee regarding the export of advanced artificial intelligence chips to China.",
+    "context": "Federal authorities enforce technological export restrictions intended to prevent foreign intelligence access to advanced semiconductors.",
+    "scope": "The regulatory oversight directly affects international semiconductor supply chains, US technology firms, and global computing infrastructure."
   },
   {
-    "headline": "China North Korea Leaders Hold Summit",
-    "event": "North Korean leader Kim Jong Un met Chinese President Xi Jinping during a state visit in China to agree on enhanced bilateral cooperation.",
-    "context": "The summit represents Kim's first official state visit to China as both nations navigate international diplomatic and economic pressures.",
-    "scope": "Governments, military command structures, and diplomatic bodies throughout East Asia are affected."
+    "headline": "Russian Military Strikes Infrastructure in Kyiv",
+    "event": "Russian military forces deployed a wave of drones and missiles against targets in the Ukrainian capital of Kyiv.",
+    "context": "The aerial assault forms part of a sustained campaign against municipal and strategic targets throughout the ongoing military conflict.",
+    "scope": "The bombardment directly impacts urban infrastructure, military defense operations, and civilian residents in the metropolitan region."
   }
 ]
