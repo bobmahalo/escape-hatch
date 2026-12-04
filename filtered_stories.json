@@ -1,32 +1,32 @@
 [
   {
-    "headline": "Indian Parliament Passes Expansion Legislation",
-    "event": "Indian lawmakers approved a delimitation bill that expands the national parliament and redraws electoral district boundaries.",
-    "context": "The legislation addresses long-standing population growth disparities between northern and southern Indian states.",
-    "scope": "The redistricting alters parliamentary seat allocation for India's 1.4 billion citizens."
+    "headline": "Explosion at Russian Nuclear Facility",
+    "event": "An explosion at a Russian nuclear research facility caused five recorded deaths.",
+    "context": "The site operates as a primary installation for nuclear weapons development and testing.",
+    "scope": "Facility personnel and populations residing in the surrounding jurisdiction."
   },
   {
-    "headline": "Global Temperatures Reach Record Highs",
-    "event": "Global average temperatures reached record levels in November during a strong El Ni\u00f1o ocean warming cycle.",
-    "context": "Periodic climate oscillations combined with long-term atmospheric greenhouse gas accumulation drive thermal baseline shifts.",
-    "scope": "The altered weather patterns affect global agricultural outputs, ecosystems, and human populations."
+    "headline": "Former US Official Sentenced to Prison",
+    "event": "Former National Security Adviser John Bolton received a six-month prison sentence for mishandling classified material.",
+    "context": "The conviction stems from Bolton transmitting classified diary entries detailing high-level government briefings to unaligned parties.",
+    "scope": "The defendant and United States national security administrative bodies."
   },
   {
-    "headline": "Supreme Court Hears Firearm Ban Case",
-    "event": "The United States Supreme Court heard oral arguments evaluating the constitutionality of state-level bans on semi-automatic rifles.",
-    "context": "The proceeding follows conflicting federal court rulings regarding the scope of second amendment protections for specific firearm categories.",
-    "scope": "The forthcoming judgment applies to firearm manufacturers, state legislatures, and gun owners nationwide."
+    "headline": "Venezuelan Opposition Figure Ends Exile",
+    "event": "Edmundo Gonz\u00e1lez returned to Venezuela following two years of political exile in Spain.",
+    "context": "Gonz\u00e1lez departed the country after an arrest warrant was issued following disputed national election results.",
+    "scope": "The electorate and government institutions of Venezuela."
   },
   {
-    "headline": "Nvidia CEO Testifies on Microchip Exports",
-    "event": "Nvidia Chief Executive Jensen Huang testified before a United States Senate committee regarding the export of advanced artificial intelligence chips to China.",
-    "context": "Federal authorities enforce technological export restrictions intended to prevent foreign intelligence access to advanced semiconductors.",
-    "scope": "The regulatory oversight directly affects international semiconductor supply chains, US technology firms, and global computing infrastructure."
+    "headline": "US Senate Intensifies Nvidia Oversight",
+    "event": "United States senators requested subpoenas for Nvidia board members concerning alleged semiconductor smuggling into China.",
+    "context": "Legislative committees are investigating whether federal cabinet officials and executive leadership ignored warnings of export control violations.",
+    "scope": "Semiconductor manufacturers, international technology supply chains, and public market investors."
   },
   {
-    "headline": "Russian Military Strikes Infrastructure in Kyiv",
-    "event": "Russian military forces deployed a wave of drones and missiles against targets in the Ukrainian capital of Kyiv.",
-    "context": "The aerial assault forms part of a sustained campaign against municipal and strategic targets throughout the ongoing military conflict.",
-    "scope": "The bombardment directly impacts urban infrastructure, military defense operations, and civilian residents in the metropolitan region."
+    "headline": "Syrian Officer Deaths Raise Conflict Tensions",
+    "event": "Military strikes in Syria killed multiple Syrian officers, increasing operational instability in the region.",
+    "context": "The targeted strikes follow an escalation in hostilities involving armed forces aligned with Iran.",
+    "scope": "State military forces and civilian populations within the target zones."
   }
 ]
