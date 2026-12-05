@@ -55,6 +55,10 @@ Headline: Edmundo González, Venezuela's election winner, returns from exile in 
 Summary: González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.
 ---
 Source: NPR Politics
+Headline: 10 years on, how 'Pizzagate' changed political discourse in the U.S.
+Summary: Ten years ago, a man walked into a neighborhood pizza shop in Washington, D.C., and started firing a gun. "Pizzagate" — as it's now known — has left a lasting mark on American politics.
+---
+Source: NPR Politics
 Headline: Democrats learned lessons about investigating Trump. Can they apply them this time?
 Summary: As Democrats prepare to take over committee gavels, lessons from the last time they held the majority are informing how they can get the administration to comply with their oversight requests.
 ---
@@ -77,8 +81,4 @@ Summary: East Potomac Park in D.C. is open under a judge's order, but without a 
 Source: NPR Politics
 Headline: Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'
 Summary: Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and "did nothing about it."
----
-Source: NPR Politics
-Headline: Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes
-Summary: Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.
 ---
