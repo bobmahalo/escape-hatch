@@ -1,32 +1,32 @@
 [
   {
-    "headline": "Gadi Eisenkot Forms Israeli Coalition",
-    "event": "Israeli opposition politician Gadi Eisenkot notified President Isaac Herzog that he secured a governing coalition to form a government.",
-    "context": "The coalition agreement follows parliamentary negotiations to assemble a governing majority in the Knesset.",
-    "scope": "This development directly affects the institutional executive governance of Israel and its diplomatic state relations."
+    "headline": "Far-Right Party Wins German State Leadership",
+    "event": "Ulrich Siegmund of the Alternative for Germany party assumed leadership of the Saxony-Anhalt state government.",
+    "context": "This marks the first instance of a far-right political party governing a German state since World War II.",
+    "scope": "The leadership change directly affects the governance of Saxony-Anhalt and alters national coalition dynamics in Germany."
   },
   {
-    "headline": "Houthi Missile Hits Riyadh Skyscraper",
-    "event": "A high-rise commercial building in Riyadh sustained damage from a strike conducted by Yemen-based Houthi forces.",
-    "context": "The event occurs amid ongoing military exchanges between Houthi units and Saudi Arabian defense networks.",
-    "scope": "The impact directly affects commercial operations in Riyadh and international security assessments across the Arabian Peninsula."
+    "headline": "Executive Charged with Illegal Chip Diversion",
+    "event": "An executive affiliated with Megaspeed was charged with illegally transferring billions of dollars in Nvidia microchips to China.",
+    "context": "The United States enforces strict trade controls intended to restrict Chinese access to advanced artificial intelligence computing hardware.",
+    "scope": "The legal enforcement impacts corporate entities involved in international semiconductor trade and technology supply chains."
   },
   {
-    "headline": "Israeli Strike Kills Hamas Commander",
-    "event": "An overnight Israeli military strike in Gaza resulted in the death of Nafez Sabih, the commander of Hamas's military wing.",
-    "context": "The targeted operation occurred alongside diplomatic efforts by the United States to negotiate troop withdrawals and disarmament terms.",
-    "scope": "The event directly alters the military command hierarchy of Hamas and impacts security conditions in Gaza."
+    "headline": "Report Details Mercenary Deployment in Sudan",
+    "event": "An investigation revealed that the United Arab Emirates armed and trained Colombian mercenaries to fight for Sudan's Rapid Support Forces.",
+    "context": "Sudan has been engaged in internal armed conflict between military factions and paramilitary forces since April 2023.",
+    "scope": "The foreign intervention directly affects military engagements and civilian populations in the Sudanese conflict zone."
   },
   {
-    "headline": "Militant Attack Halts Pakistan Mining",
-    "event": "Barrick Gold Corporation suspended operations at the Reko Diq copper and gold site in Pakistan after armed militants executed eight hostages.",
-    "context": "Foreign extraction infrastructure in the region has been targeted by insurgent groups opposing government-backed development deals.",
-    "scope": "The suspension directly affects international mining personnel from Australia and South Africa and interrupts foreign direct investment in Pakistan."
+    "headline": "EEOC Rescinds Corporate Demographic Reporting Mandate",
+    "event": "The Equal Employment Opportunity Commission voted to terminate the rule requiring businesses to submit annual data regarding employee race and sex.",
+    "context": "The demographic reporting regulation was established in 1966 to monitor corporate compliance with federal civil rights legislation.",
+    "scope": "The rule change applies to private US employers previously required to track and submit worker demographic data."
   },
   {
-    "headline": "Chuck Schumer Announces 2028 Retirement",
-    "event": "United States Senate Democratic Leader Chuck Schumer announced he will not seek re-election at the conclusion of his term in 2028.",
-    "context": "Schumer has held public office since 1974 and has led the Senate Democratic caucus since 2017.",
-    "scope": "This decision affects the internal legislative leadership transition within the United States Senate and the Democratic Party."
+    "headline": "Supreme Court Hears State Voting Case",
+    "event": "The United States Supreme Court reviewed oral arguments concerning Arizona statutory provisions regarding voter registration and roll purges.",
+    "context": "The legal challenge targets key components of federal voting legislation regulating state-level election administration.",
+    "scope": "The final judicial ruling will directly affect voter registration procedures and eligibility maintenance nationwide."
   }
 ]
