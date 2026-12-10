@@ -1,30 +1,46 @@
 Source: BBC World
-Headline: World on borrowed time with AI safety, Microsoft warns
-Summary: Microsoft president Brad Smith says the world should not wait for "something truly catastrophic" before acting.
+Headline: Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party
+Summary: The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.
 ---
 Source: BBC World
-Headline: Far right takes power in German state for first time since World War Two
-Summary: Germany's chancellor warns of a "profound turning-point" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.
+Headline: Why this super El Niño is raising new questions about our changing climate
+Summary: A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?
 ---
 Source: BBC World
-Headline: Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
-Summary: Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.
+Headline: Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal
+Summary: Huang's conduct has led to several investigations into Nvidia's operations.
 ---
 Source: BBC World
-Headline: Batman and Daredevil comic book author Frank Miller dies at 69
-Summary: Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.
+Headline: Can $34,000 buy you a decent job in China? This family thought so
+Summary: Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.
 ---
 Source: BBC World
-Headline: Estonia questions whether Nato ready to fend off Russian threat by 2030
-Summary: Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.
+Headline: Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support
+Summary: In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.
 ---
 Source: BBC World
-Headline: French right-winger Lisnard shakes up presidential race and challenges front-runners
-Summary: David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.
+Headline: Federal Reserve hikes US interest rate and signals further rises likely in 2027
+Summary: It comes after Trump called higher interest rates "very unfair" and said lower rates would help the government pay down its debt.
 ---
 Source: BBC World
-Headline: Alexandria Ocasio-Cortez to run for Senate in 2028
-Summary: She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.
+Headline: Has Australia's under-16s social media ban worked, one year on?
+Summary: One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.
+---
+Source: NPR World
+Headline: SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed
+Summary: The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.
+---
+Source: NPR World
+Headline: Syrians celebrate the anniversary of the fall of a dictator
+Summary: Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary
+---
+Source: NPR World
+Headline: Iran-backed Houthi rebels strike skyscraper in Saudi capital
+Summary: An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.
+---
+Source: NPR World
+Headline: House panel says CIA interfered with findings about 'Havana syndrome'
+Summary: The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.
 ---
 Source: NPR World
 Headline: It's the first study to gauge what actually happened with HIV deaths after USAID cuts
@@ -38,47 +54,31 @@ Source: NPR World
 Headline: 'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza
 Summary: "NAZA" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped "normalize" the killing of civilians in Gaza.
 ---
-Source: NPR World
-Headline: Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute
-Summary: Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.
----
-Source: NPR World
-Headline: A far-right party will lead a German state for the first time since the Nazi era
-Summary: A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it "a profound turning point."
----
-Source: NPR World
-Headline: SCOTUS  weighs voter registration case. And, Trump to use TikTok settlement for arch
-Summary: The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.
----
-Source: NPR World
-Headline: UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds
-Summary: A new report finds the United Arab Emirates armed and trained Colombian mercenaries to fight with Sudan's RSF militia, putting its bid for the UN's top job back under scrutiny.
+Source: NPR Politics
+Headline: House passes bill that would ban lawmakers from buying stocks
+Summary: The bill would bar lawmakers from stock purchases, but also apply to the president, vice president and members of the Supreme Court.
 ---
 Source: NPR Politics
-Headline: Supreme Court heads toward possibly dismantling another federal voting law
-Summary: The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.
+Headline: Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker
+Summary: In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.
 ---
 Source: NPR Politics
-Headline: Ex-head of USAID responds to Trump administration posting agency's internal documents
-Summary: NPR's Sacha Pfeiffer talks with Samantha Power, who led USAID during the Biden administration, about the Trump administration's sharing of internal USAID documents.
+Headline: 82 attorneys' law licenses are suspended over tampered bar exam scores in Arkansas
+Summary: In Arkansas, an official has been accused of changing scores on the state bar exam. Aas a result, 82 attorneys will be unlicensed. NPR's Sacha Pfeiffer speaks with Tess Vrbin of the Arkansas Advocate.
 ---
 Source: NPR Politics
-Headline: How AOC 'exploded the possibility' of who can be in politics
-Summary: NPR's Sacha Pfeiffer talks with journalist Rebecca Traister, who has covered Alexandria Ocasio-Cortez in Congress, about the announcement that she will run for Senate in 2028.
+Headline: Republicans are on divergent paths as they try to avoid another government shutdown
+Summary: With a shutdown deadline fast approaching, the House on Wednesday passed a narrowly-tailored stopgap plan to keep the government open, while the Senate struggled to make progress on a broader bill.
 ---
 Source: NPR Politics
-Headline: Alexandria Ocasio-Cortez announces plans for 2028 Senate bid
-Summary: Alexandria Ocasio Cortez put an end to speculation about her political future on Tuesday, announcing her plans to run for U.S. Senate in 2028.
+Headline: Hacks on water facilities more widespread than previously thought, new research finds
+Summary: Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries.
 ---
 Source: NPR Politics
-Headline: Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex
-Summary: For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.
+Headline: SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed
+Summary: The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.
 ---
 Source: NPR Politics
-Headline: Alexandria Ocasio-Cortez says she will run for U.S. Senate
-Summary: The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.
----
-Source: NPR Politics
-Headline: SCOTUS  weighs voter registration case. And, Trump to use TikTok settlement for arch
-Summary: The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.
+Headline: Legal and media coalition pushes courts for access to denaturalization records
+Summary: The coalition wrote to federal chief judges this week, arguing that having to visit far-flung courthouses is a costly burden for reporters and lawyers seeking to arrange pro bono help.
 ---

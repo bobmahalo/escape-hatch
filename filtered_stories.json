@@ -1,32 +1,32 @@
 [
   {
-    "headline": "Far-Right Party Wins German State Leadership",
-    "event": "Ulrich Siegmund of the Alternative for Germany party assumed leadership of the Saxony-Anhalt state government.",
-    "context": "This marks the first instance of a far-right political party governing a German state since World War II.",
-    "scope": "The leadership change directly affects the governance of Saxony-Anhalt and alters national coalition dynamics in Germany."
+    "headline": "Nvidia Cuts CEO Compensation Amid Investigation",
+    "event": "Nvidia reduced chief executive Jensen Huang's salary to one dollar and recorded share forfeitures following federal investigations into export control violations.",
+    "context": "U.S. authorities indicted a Chinese executive for illegally diverting restricted Nvidia artificial intelligence hardware to Chinese entities.",
+    "scope": "Nvidia shareholders and global supply networks for export-controlled microprocessors are directly affected."
   },
   {
-    "headline": "Executive Charged with Illegal Chip Diversion",
-    "event": "An executive affiliated with Megaspeed was charged with illegally transferring billions of dollars in Nvidia microchips to China.",
-    "context": "The United States enforces strict trade controls intended to restrict Chinese access to advanced artificial intelligence computing hardware.",
-    "scope": "The legal enforcement impacts corporate entities involved in international semiconductor trade and technology supply chains."
+    "headline": "Federal Reserve Increases US Interest Rates",
+    "event": "The Federal Reserve raised U.S. interest rates and signaled additional rate increases through 2027.",
+    "context": "The monetary policy decision follows public statements from the executive branch advocating for lower interest rates to mitigate federal debt costs.",
+    "scope": "Borrowers, financial institutions, and global entities operating within U.S. dollar credit markets are impacted."
   },
   {
-    "headline": "Report Details Mercenary Deployment in Sudan",
-    "event": "An investigation revealed that the United Arab Emirates armed and trained Colombian mercenaries to fight for Sudan's Rapid Support Forces.",
-    "context": "Sudan has been engaged in internal armed conflict between military factions and paramilitary forces since April 2023.",
-    "scope": "The foreign intervention directly affects military engagements and civilian populations in the Sudanese conflict zone."
+    "headline": "Houthi Aerial Attack Hits Riyadh Skyscraper",
+    "event": "An aerial attack executed by Iran-backed Houthi rebels struck a commercial skyscraper in Riyadh, injuring at least 13 individuals.",
+    "context": "Houthi forces based in Yemen have targeted Saudi municipal and commercial infrastructure throughout the prolonged regional conflict.",
+    "scope": "Commercial occupants of the affected building and regional air defense sectors in Saudi Arabia are directly affected."
   },
   {
-    "headline": "EEOC Rescinds Corporate Demographic Reporting Mandate",
-    "event": "The Equal Employment Opportunity Commission voted to terminate the rule requiring businesses to submit annual data regarding employee race and sex.",
-    "context": "The demographic reporting regulation was established in 1966 to monitor corporate compliance with federal civil rights legislation.",
-    "scope": "The rule change applies to private US employers previously required to track and submit worker demographic data."
+    "headline": "US House Passes Lawmaker Stock Ban",
+    "event": "The United States House of Representatives passed legislation prohibiting federal lawmakers, executive leadership, and Supreme Court justices from purchasing individual stocks.",
+    "context": "The bill addresses long-standing ethics complaints regarding potential conflict of interest and insider trading by government officials.",
+    "scope": "Members of Congress, the U.S. President, Vice President, Supreme Court justices, and their financial managers are bound by the regulation."
   },
   {
-    "headline": "Supreme Court Hears State Voting Case",
-    "event": "The United States Supreme Court reviewed oral arguments concerning Arizona statutory provisions regarding voter registration and roll purges.",
-    "context": "The legal challenge targets key components of federal voting legislation regulating state-level election administration.",
-    "scope": "The final judicial ruling will directly affect voter registration procedures and eligibility maintenance nationwide."
+    "headline": "Cyberattacks Compromise Global Water Infrastructure",
+    "event": "Cybersecurity research revealed that recent network intrusions compromised thousands of industrial control devices at water treatment facilities across more than 24 countries.",
+    "context": "Threat actors systematically targeted vulnerable industrial control software connected to public utility networks during the summer.",
+    "scope": "Municipal utility providers and populations reliant on affected water treatment facilities in more than two dozen nations are impacted."
   }
 ]
