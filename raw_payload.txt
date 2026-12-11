@@ -1,84 +1,84 @@
 Source: BBC World
-Headline: Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party
-Summary: The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.
+Headline: Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu
+Summary: The former military chief vowed to "change the course" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.
 ---
 Source: BBC World
-Headline: Why this super El Niño is raising new questions about our changing climate
-Summary: A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?
+Headline: Gadi Eisenkot is Israel's new PM – how could it change the country?
+Summary: The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.
 ---
 Source: BBC World
-Headline: Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal
-Summary: Huang's conduct has led to several investigations into Nvidia's operations.
+Headline: Anthony Albanese reassures Australians after high profile cyber attacks
+Summary: The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.
 ---
 Source: BBC World
-Headline: Can $34,000 buy you a decent job in China? This family thought so
-Summary: Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.
+Headline: Cubans' mental health at breaking point as US blockade bites
+Summary: The Trump administration's policy of "maximum pressure" on Cuba has worsened an already dire energy crisis.
 ---
 Source: BBC World
-Headline: Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support
-Summary: In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.
+Headline: Who is Time Person of The Year Dario Amodei?
+Summary: It comes as advances made by AI are triggering increased concerns about the technology.
 ---
 Source: BBC World
-Headline: Federal Reserve hikes US interest rate and signals further rises likely in 2027
-Summary: It comes after Trump called higher interest rates "very unfair" and said lower rates would help the government pay down its debt.
+Headline: Buyer of Princess Diana's $5.8m 'revenge dress' revealed
+Summary: The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.
 ---
 Source: BBC World
-Headline: Has Australia's under-16s social media ban worked, one year on?
-Summary: One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.
+Headline: 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef
+Summary: Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.
+---
+Source: NPR World
+Headline: Greetings from a Nairobi market, where the West's unwanted clothes begin a second life
+Summary: Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter gloves — come to Nairobi's Gikomba market and are sold as "brand-new secondhand."
+---
+Source: NPR World
+Headline: Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference
+Summary: Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.
+---
+Source: NPR World
+Headline: GOP leaders at odds on how to fund government. And, Israel to swear in a new government
+Summary: With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.
+---
+Source: NPR World
+Headline: What to know about Israel's new government
+Summary: Israel's parliament voted Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government was sworn in Thursday night local time, following the historic elections in October.
+---
+Source: NPR World
+Headline: Why Princess Diana's beloved revenge dress sold for $7.2 million
+Summary: Princess Diana's revenge dress set a world auction record at Sotheby's in New York. The little black dress that once stole the headlines is making them again.
+---
+Source: NPR World
+Headline: Napoleon's sword outlived his empire. Now it could fetch millions
+Summary: The gold-decorated saber accompanied the feared French general into the Battle of Marengo. The buyer will get a piece of the legend, with one condition: it cannot permanently leave the country.
 ---
 Source: NPR World
 Headline: SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed
 Summary: The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.
 ---
-Source: NPR World
-Headline: Syrians celebrate the anniversary of the fall of a dictator
-Summary: Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary
+Source: NPR Politics
+Headline: Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers
+Summary: During a Senate confirmation hearing for Lt. Gen. Patrick Frank, he was peppered with questions about his previous oversight role when six U.S. service members died in an Iranian attack in Kuwait.
 ---
-Source: NPR World
-Headline: Iran-backed Houthi rebels strike skyscraper in Saudi capital
-Summary: An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.
+Source: NPR Politics
+Headline: Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing
+Summary: House Intelligence Committee members said CEO Jensen Huang's latest testimony left them with more questions than answers about his company's security and compliance practices.
 ---
-Source: NPR World
-Headline: House panel says CIA interfered with findings about 'Havana syndrome'
-Summary: The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.
+Source: NPR Politics
+Headline: Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights
+Summary: Trump officials proposed banning a census question on sexual orientation because of its "sensitive nature." Newly released research shows it may not be harder to answer than common survey questions.
 ---
-Source: NPR World
-Headline: It's the first study to gauge what actually happened with HIV deaths after USAID cuts
-Summary: After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.
+Source: NPR Politics
+Headline: How Nvidia has tried to influence congressional regulation
+Summary: Nvidia's embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee.
 ---
-Source: NPR World
-Headline: New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv
-Summary: Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night.
+Source: NPR Politics
+Headline: GOP leaders at odds on how to fund government. And, Israel to swear in a new government
+Summary: With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.
 ---
-Source: NPR World
-Headline: 'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza
-Summary: "NAZA" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped "normalize" the killing of civilians in Gaza.
+Source: NPR Politics
+Headline: The new BAAJA law gets its first test — in the fight over Trump's D.C. golf course
+Summary: Days after President Trump signed BAAJA, the DOJ argued a court now has less power to block his golf course redesign. Legal experts see it as an early test of a new administration strategy.
 ---
 Source: NPR Politics
 Headline: House passes bill that would ban lawmakers from buying stocks
 Summary: The bill would bar lawmakers from stock purchases, but also apply to the president, vice president and members of the Supreme Court.
----
-Source: NPR Politics
-Headline: Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker
-Summary: In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.
----
-Source: NPR Politics
-Headline: 82 attorneys' law licenses are suspended over tampered bar exam scores in Arkansas
-Summary: In Arkansas, an official has been accused of changing scores on the state bar exam. Aas a result, 82 attorneys will be unlicensed. NPR's Sacha Pfeiffer speaks with Tess Vrbin of the Arkansas Advocate.
----
-Source: NPR Politics
-Headline: Republicans are on divergent paths as they try to avoid another government shutdown
-Summary: With a shutdown deadline fast approaching, the House on Wednesday passed a narrowly-tailored stopgap plan to keep the government open, while the Senate struggled to make progress on a broader bill.
----
-Source: NPR Politics
-Headline: Hacks on water facilities more widespread than previously thought, new research finds
-Summary: Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries.
----
-Source: NPR Politics
-Headline: SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed
-Summary: The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.
----
-Source: NPR Politics
-Headline: Legal and media coalition pushes courts for access to denaturalization records
-Summary: The coalition wrote to federal chief judges this week, arguing that having to visit far-flung courthouses is a costly burden for reporters and lawyers seeking to arrange pro bono help.
 ---
