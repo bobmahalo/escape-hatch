@@ -1,30 +1,46 @@
 Source: BBC World
-Headline: Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu
-Summary: The former military chief vowed to "change the course" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.
+Headline: Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
+Summary: Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.
 ---
 Source: BBC World
-Headline: Gadi Eisenkot is Israel's new PM – how could it change the country?
-Summary: The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.
+Headline: Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine
+Summary: At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv
 ---
 Source: BBC World
-Headline: Anthony Albanese reassures Australians after high profile cyber attacks
-Summary: The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.
+Headline: One person killed in 'targeted attack on Muslim community' at Milwaukee mosque
+Summary: The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.
 ---
 Source: BBC World
-Headline: Cubans' mental health at breaking point as US blockade bites
-Summary: The Trump administration's policy of "maximum pressure" on Cuba has worsened an already dire energy crisis.
+Headline: Senate passes funding bill to avert US government shutdown
+Summary: The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.
 ---
 Source: BBC World
-Headline: Who is Time Person of The Year Dario Amodei?
-Summary: It comes as advances made by AI are triggering increased concerns about the technology.
+Headline: Harry, Meghan and ex-PMs' passports appear to have been exposed in breach
+Summary: The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.
 ---
 Source: BBC World
-Headline: Buyer of Princess Diana's $5.8m 'revenge dress' revealed
-Summary: The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.
+Headline: Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on
+Summary: The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.
 ---
 Source: BBC World
-Headline: 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef
-Summary: Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.
+Headline: Cyclone lashes Maldives after triggering floods in Sri Lanka
+Summary: The Maldives has declared a state of national disaster ahead of Cyclone Kaani.
+---
+Source: NPR World
+Headline: U.S. draw sets up Sweden showdown at 2027 Women's World Cup
+Summary: The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.
+---
+Source: NPR World
+Headline: Guggenheim Abu Dhabi opens, casting a light on global pop art
+Summary: Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.
+---
+Source: NPR World
+Headline: Indonesia elects new vice president as authorities probe alleged plot
+Summary: This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.
+---
+Source: NPR World
+Headline: Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death
+Summary: Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.
 ---
 Source: NPR World
 Headline: Greetings from a Nairobi market, where the West's unwanted clothes begin a second life
@@ -38,21 +54,25 @@ Source: NPR World
 Headline: GOP leaders at odds on how to fund government. And, Israel to swear in a new government
 Summary: With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.
 ---
-Source: NPR World
-Headline: What to know about Israel's new government
-Summary: Israel's parliament voted Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government was sworn in Thursday night local time, following the historic elections in October.
+Source: NPR Politics
+Headline: What we know about the Milwaukee Islamic center shooting
+Summary: At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement.
 ---
-Source: NPR World
-Headline: Why Princess Diana's beloved revenge dress sold for $7.2 million
-Summary: Princess Diana's revenge dress set a world auction record at Sotheby's in New York. The little black dress that once stole the headlines is making them again.
+Source: NPR Politics
+Headline: Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say
+Summary: Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and "ballistic armor with a swastika on it" belonging to the suspect at the scene.
 ---
-Source: NPR World
-Headline: Napoleon's sword outlived his empire. Now it could fetch millions
-Summary: The gold-decorated saber accompanied the feared French general into the Battle of Marengo. The buyer will get a piece of the legend, with one condition: it cannot permanently leave the country.
+Source: NPR Politics
+Headline: Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death
+Summary: Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.
 ---
-Source: NPR World
-Headline: SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed
-Summary: The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.
+Source: NPR Politics
+Headline: Senate passes stopgap bill to extend government funding, averting a shutdown
+Summary: The legislation extends most government funding at current levels for three months. Its passage came just hours ahead of a midnight shutdown deadline.
+---
+Source: NPR Politics
+Headline: A federal THC ban is a buzzkill for customers and businesses
+Summary: A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles.
 ---
 Source: NPR Politics
 Headline: Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers
@@ -61,24 +81,4 @@ Summary: During a Senate confirmation hearing for Lt. Gen. Patrick Frank, he was
 Source: NPR Politics
 Headline: Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing
 Summary: House Intelligence Committee members said CEO Jensen Huang's latest testimony left them with more questions than answers about his company's security and compliance practices.
----
-Source: NPR Politics
-Headline: Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights
-Summary: Trump officials proposed banning a census question on sexual orientation because of its "sensitive nature." Newly released research shows it may not be harder to answer than common survey questions.
----
-Source: NPR Politics
-Headline: How Nvidia has tried to influence congressional regulation
-Summary: Nvidia's embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee.
----
-Source: NPR Politics
-Headline: GOP leaders at odds on how to fund government. And, Israel to swear in a new government
-Summary: With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.
----
-Source: NPR Politics
-Headline: The new BAAJA law gets its first test — in the fight over Trump's D.C. golf course
-Summary: Days after President Trump signed BAAJA, the DOJ argued a court now has less power to block his golf course redesign. Legal experts see it as an early test of a new administration strategy.
----
-Source: NPR Politics
-Headline: House passes bill that would ban lawmakers from buying stocks
-Summary: The bill would bar lawmakers from stock purchases, but also apply to the president, vice president and members of the Supreme Court.
 ---

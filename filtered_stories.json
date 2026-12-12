@@ -1,32 +1,32 @@
 [
   {
-    "headline": "Eisenkot Sworn In As Prime Minister",
-    "event": "The Israeli parliament voted to approve a new coalition government led by Prime Minister Gadi Eisenkot, concluding the tenure of Benjamin Netanyahu.",
-    "context": "The transition follows national elections held in October and subsequent coalition negotiations.",
-    "scope": "The political shift directly affects the populace of Israel and alters diplomatic relations across the Middle East."
+    "headline": "US Senate passes government funding bill",
+    "event": "The United States Senate passed a temporary spending bill to avert a federal government shutdown hours before the deadline.",
+    "context": "Disagreements between House and Senate leadership over budget allocations threatened to halt non-essential federal operations.",
+    "scope": "Federal departments, civil service employees, and individuals relying on United States public services."
   },
   {
-    "headline": "US House Passes Stock Purchase Ban",
-    "event": "The United States House of Representatives passed legislation prohibiting federal lawmakers, the president, vice president, and Supreme Court justices from buying individual stocks.",
-    "context": "The bill follows sustained bipartisan debate regarding potential conflicts of interest and insider trading by elected officials.",
-    "scope": "The regulation directly restricts the financial activity of top officials across all three branches of the federal government."
+    "headline": "Gadi Eisenkot becomes Israeli Prime Minister",
+    "event": "The Israeli parliament approved a new government led by Gadi Eisenkot, replacing outgoing Prime Minister Benjamin Netanyahu.",
+    "context": "The transition follows a parliamentary coalition realignment that removed Netanyahu from office after years of political instability.",
+    "scope": "The population of Israel and foreign governments involved in Middle Eastern diplomatic relations."
   },
   {
-    "headline": "Putin Addresses Ukraine Campaign and Arsenal",
-    "event": "Russian President Vladimir Putin stated during a year-end news conference that Russian forces are advancing in Ukraine and detailed Russia's nuclear capacity relative to NATO.",
-    "context": "The statement comes amid an ongoing military conflict in Ukraine and widespread international economic sanctions against Russia.",
-    "scope": "The strategic positioning directly affects military forces and civilian populations in Ukraine and Russia, alongside NATO strategic defense planners."
+    "headline": "Ukraine and Russia consider ceasefire proposals",
+    "event": "Ukrainian and Russian leaders held separate communications regarding prisoner exchanges and temporary holiday ceasefire proposals.",
+    "context": "The talks occur amidst ongoing missile strikes and ground combat operations throughout eastern and southern Ukraine.",
+    "scope": "Civilians residing in active conflict zones and military personnel deployed along the front lines."
   },
   {
-    "headline": "US Indicts Executive Over Technology Diversion",
-    "event": "United States federal prosecutors indicted a Chinese executive for allegedly aiding firm Megaspeed in illegally diverting Nvidia microchip hardware to China.",
-    "context": "The United States maintains export controls intended to restrict the transfer of advanced artificial intelligence hardware to foreign entities.",
-    "scope": "The legal action directly impacts technology supply chain operators, international trade compliance bodies, and diplomatic relations between the US and China."
+    "headline": "Security flaw exposes global passport data",
+    "event": "A security researcher uncovered vulnerabilities in six national immigration systems, exposing millions of passport and visa records.",
+    "context": "National border authorities rely on centralized digital databases to process international travel authorizations and identity records.",
+    "scope": "Millions of international travelers, diplomats, and former government officials whose personal data was accessible."
   },
   {
-    "headline": "Supreme Court Reviews Third-Country Deportations",
-    "event": "The United States Supreme Court agreed to evaluate whether lower federal courts have the authority to block executive policies regarding third-country migrant deportations.",
-    "context": "The executive branch seeks to establish broader administrative authority over border enforcement procedures without judicial intervention.",
-    "scope": "The legal determination directly affects non-citizen migrants subject to United States deportation proceedings."
+    "headline": "Gunman attacks Islamic center in Milwaukee",
+    "event": "An armed suspect wearing a swastika killed one person at a Milwaukee mosque before being fatally shot by a civilian.",
+    "context": "The incident occurred at a religious facility in Wisconsin and is undergoing investigation by local law enforcement.",
+    "scope": "Members of the Milwaukee Islamic Da'wa Center and the surrounding local community."
   }
 ]
