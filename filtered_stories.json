@@ -1,32 +1,32 @@
 [
   {
-    "headline": "US Senate passes government funding bill",
-    "event": "The United States Senate passed a temporary spending bill to avert a federal government shutdown hours before the deadline.",
-    "context": "Disagreements between House and Senate leadership over budget allocations threatened to halt non-essential federal operations.",
-    "scope": "Federal departments, civil service employees, and individuals relying on United States public services."
+    "headline": "Serbian Factory Explosion Kills 11",
+    "event": "A series of detonations at an explosives manufacturing facility in Bari\u010d killed 11 people and injured over 1,700.",
+    "context": "The plant serves as a production site for industrial and defense materials near Belgrade.",
+    "scope": "Directly affects the surviving victims, local health systems, and residents of the Bari\u010d area."
   },
   {
-    "headline": "Gadi Eisenkot becomes Israeli Prime Minister",
-    "event": "The Israeli parliament approved a new government led by Gadi Eisenkot, replacing outgoing Prime Minister Benjamin Netanyahu.",
-    "context": "The transition follows a parliamentary coalition realignment that removed Netanyahu from office after years of political instability.",
-    "scope": "The population of Israel and foreign governments involved in Middle Eastern diplomatic relations."
+    "headline": "Belgian Prime Minister Submits Resignation",
+    "event": "Prime Minister Bart De Wever resigned after failure to secure a parliamentary consensus on the national budget.",
+    "context": "Belgium operates under complex coalition agreements that require multi-party approval for annual fiscal policy.",
+    "scope": "Affects federal administration, public sector funding, and the general population of Belgium."
   },
   {
-    "headline": "Ukraine and Russia consider ceasefire proposals",
-    "event": "Ukrainian and Russian leaders held separate communications regarding prisoner exchanges and temporary holiday ceasefire proposals.",
-    "context": "The talks occur amidst ongoing missile strikes and ground combat operations throughout eastern and southern Ukraine.",
-    "scope": "Civilians residing in active conflict zones and military personnel deployed along the front lines."
+    "headline": "Catalan Leader Returns From Exile",
+    "event": "Former Catalan President Carles Puigdemont re-entered Spain after nine years of self-imposed exile in Belgium.",
+    "context": "Puigdemont fled in 2017 after leading a regional independence referendum that Spanish courts ruled illegal.",
+    "scope": "Affects Spanish judicial authorities, regional politics in Catalonia, and national parliamentary dynamics."
   },
   {
-    "headline": "Security flaw exposes global passport data",
-    "event": "A security researcher uncovered vulnerabilities in six national immigration systems, exposing millions of passport and visa records.",
-    "context": "National border authorities rely on centralized digital databases to process international travel authorizations and identity records.",
-    "scope": "Millions of international travelers, diplomats, and former government officials whose personal data was accessible."
+    "headline": "Israel Approves Government Under Eisenkot",
+    "event": "The Israeli parliament confirmed a new government headed by Prime Minister Gadi Eisenkot.",
+    "context": "The leadership change occurs amid continued military engagements in the Gaza Strip and ongoing political realignment.",
+    "scope": "Affects the political structure of Israel, residents of the region, and regional security policy."
   },
   {
-    "headline": "Gunman attacks Islamic center in Milwaukee",
-    "event": "An armed suspect wearing a swastika killed one person at a Milwaukee mosque before being fatally shot by a civilian.",
-    "context": "The incident occurred at a religious facility in Wisconsin and is undergoing investigation by local law enforcement.",
-    "scope": "Members of the Milwaukee Islamic Da'wa Center and the surrounding local community."
+    "headline": "US Senate Approves Stopgap Funding",
+    "event": "The United States Senate passed legislation to maintain federal government funding through mid-March.",
+    "context": "The measure was enacted immediately prior to the expiration of previous statutory funding authorizations.",
+    "scope": "Affects federal employees, contractors, and public operations across the United States."
   }
 ]

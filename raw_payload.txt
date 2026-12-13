@@ -1,58 +1,74 @@
 Source: BBC World
-Headline: Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
-Summary: Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.
+Headline: Blast at Serbia explosives factory kills 11 and injures more than 1,700
+Summary: The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.
 ---
 Source: BBC World
-Headline: Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine
-Summary: At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv
+Headline: 'It's a catastrophe': Moment blast rips through Serbia explosives factory
+Summary: A number of people are dead and hundreds injured, local officials say.
 ---
 Source: BBC World
-Headline: One person killed in 'targeted attack on Muslim community' at Milwaukee mosque
-Summary: The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.
+Headline: Serbia explosion survivors describe waking to screams and blasts rocking homes
+Summary: Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.
 ---
 Source: BBC World
-Headline: Senate passes funding bill to avert US government shutdown
-Summary: The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.
+Headline: Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US
+Summary: More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of "Jacky" and better public safety.
 ---
 Source: BBC World
-Headline: Harry, Meghan and ex-PMs' passports appear to have been exposed in breach
-Summary: The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.
+Headline: 500 applications and no luck: A top student's battle to find a job in China
+Summary: For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.
 ---
 Source: BBC World
-Headline: Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on
-Summary: The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.
+Headline: Belgium's prime minister resigns after failed budget negotiations
+Summary: Bart De Wever quits after months of failed negotiations over the country's budget.
 ---
 Source: BBC World
-Headline: Cyclone lashes Maldives after triggering floods in Sri Lanka
-Summary: The Maldives has declared a state of national disaster ahead of Cyclone Kaani.
+Headline: Gaza doctors save baby delivered from mother killed in Israeli air strike
+Summary: The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.
+---
+Source: NPR World
+Headline: Massive explosion rips through Serbian sky early Saturday morning
+Summary: NPR's Felix Contreras speaks with veteran journalist Guy De Launey about the massive explosion at a weapon manufacturing facility near the Serbian capital Belgrade.
+---
+Source: NPR World
+Headline: As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril
+Summary: Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were damaged by attacks.
+---
+Source: NPR World
+Headline: Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile
+Summary: Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.
+---
+Source: NPR World
+Headline: Will the UN enter the new year without a secretary-general?
+Summary: Will the Security Council finally agree on who should be the next Secretary General or will the world body be leaderless in the new year? That's the question many UN watchers are asking these days
+---
+Source: NPR World
+Headline: Women drivers love these autorickshaws. So does Prince William's Earthshot Prize
+Summary: The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adopters.
+---
+Source: NPR World
+Headline: Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700
+Summary: A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,700, damaged houses and forced evacuations.
 ---
 Source: NPR World
 Headline: U.S. draw sets up Sweden showdown at 2027 Women's World Cup
 Summary: The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.
 ---
-Source: NPR World
-Headline: Guggenheim Abu Dhabi opens, casting a light on global pop art
-Summary: Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.
+Source: NPR Politics
+Headline: Why AOC's Senate bid didn't come as a surprise to those who were watching
+Summary: NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid.
 ---
-Source: NPR World
-Headline: Indonesia elects new vice president as authorities probe alleged plot
-Summary: This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.
+Source: NPR Politics
+Headline: A majority of states will soon be led by Democratic governors
+Summary: In January, there will be more Democrats running states than Republicans after major wins up and down the ballot in the midterm election, raising questions about priorities amid divided government.
 ---
-Source: NPR World
-Headline: Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death
-Summary: Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.
+Source: NPR Politics
+Headline: Senate passes stopgap bill, narrowly averting government shutdown
+Summary: The federal government narrowly avoided running out funding on Friday, after the Senate voted to fund the government through mid-March.
 ---
-Source: NPR World
-Headline: Greetings from a Nairobi market, where the West's unwanted clothes begin a second life
-Summary: Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter gloves — come to Nairobi's Gikomba market and are sold as "brand-new secondhand."
----
-Source: NPR World
-Headline: Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference
-Summary: Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.
----
-Source: NPR World
-Headline: GOP leaders at odds on how to fund government. And, Israel to swear in a new government
-Summary: With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.
+Source: NPR Politics
+Headline: Week in Politics: Government spending bill passes; Nvidia CEO testifies to House
+Summary: We look at the government spending bill, as well as what we know about Nvidia CEO Jensen Huang's closed-door hearing before the House Intelligence Committee this week.
 ---
 Source: NPR Politics
 Headline: What we know about the Milwaukee Islamic center shooting
@@ -65,20 +81,4 @@ Summary: Milwaukee police chief Jeffrey Norman said authorities recovered multip
 Source: NPR Politics
 Headline: Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death
 Summary: Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.
----
-Source: NPR Politics
-Headline: Senate passes stopgap bill to extend government funding, averting a shutdown
-Summary: The legislation extends most government funding at current levels for three months. Its passage came just hours ahead of a midnight shutdown deadline.
----
-Source: NPR Politics
-Headline: A federal THC ban is a buzzkill for customers and businesses
-Summary: A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles.
----
-Source: NPR Politics
-Headline: Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers
-Summary: During a Senate confirmation hearing for Lt. Gen. Patrick Frank, he was peppered with questions about his previous oversight role when six U.S. service members died in an Iranian attack in Kuwait.
----
-Source: NPR Politics
-Headline: Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing
-Summary: House Intelligence Committee members said CEO Jensen Huang's latest testimony left them with more questions than answers about his company's security and compliance practices.
 ---
