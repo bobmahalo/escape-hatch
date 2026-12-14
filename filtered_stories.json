@@ -1,32 +1,32 @@
 [
   {
-    "headline": "Serbian Factory Explosion Kills 11",
-    "event": "A series of detonations at an explosives manufacturing facility in Bari\u010d killed 11 people and injured over 1,700.",
-    "context": "The plant serves as a production site for industrial and defense materials near Belgrade.",
-    "scope": "Directly affects the surviving victims, local health systems, and residents of the Bari\u010d area."
+    "headline": "Industrial Explosion Occurs in Serbia",
+    "event": "An explosion in Bari\u010d, Serbia killed 14 people and injured nearly 1,800 others.",
+    "context": "The cause of the detonation remains unverified by public safety authorities.",
+    "scope": "Thousands of local residents remain evacuated from their homes due to safety hazards."
   },
   {
-    "headline": "Belgian Prime Minister Submits Resignation",
-    "event": "Prime Minister Bart De Wever resigned after failure to secure a parliamentary consensus on the national budget.",
-    "context": "Belgium operates under complex coalition agreements that require multi-party approval for annual fiscal policy.",
-    "scope": "Affects federal administration, public sector funding, and the general population of Belgium."
+    "headline": "G20 Summit Convenes in Miami",
+    "event": "Heads of state gathered in Miami for the G20 summit, where the United States administration announced a shift away from globalism.",
+    "context": "The summit follows ongoing trade negotiations and diplomatic tensions between the United States and China.",
+    "scope": "Member nations representing major global economies are subject to the outlined policy adjustments."
   },
   {
-    "headline": "Catalan Leader Returns From Exile",
-    "event": "Former Catalan President Carles Puigdemont re-entered Spain after nine years of self-imposed exile in Belgium.",
-    "context": "Puigdemont fled in 2017 after leading a regional independence referendum that Spanish courts ruled illegal.",
-    "scope": "Affects Spanish judicial authorities, regional politics in Catalonia, and national parliamentary dynamics."
+    "headline": "Former Canadian Prime Minister Dies",
+    "event": "Former Canadian Prime Minister Paul Martin died at the age of 88.",
+    "context": "Martin served as Canada's head of government following his tenure as the nation's minister of finance.",
+    "scope": "The Canadian electorate and government institutions are impacted by the state transition."
   },
   {
-    "headline": "Israel Approves Government Under Eisenkot",
-    "event": "The Israeli parliament confirmed a new government headed by Prime Minister Gadi Eisenkot.",
-    "context": "The leadership change occurs amid continued military engagements in the Gaza Strip and ongoing political realignment.",
-    "scope": "Affects the political structure of Israel, residents of the region, and regional security policy."
+    "headline": "New Israeli Government Triggers Protests",
+    "event": "Demonstrators blocked major transportation routes in Tel Aviv following the formation of a new government led by Gadi Eisenkot.",
+    "context": "The political restructuring follows the departure of former Prime Minister Benjamin Netanyahu from office.",
+    "scope": "Israeli citizens and municipal infrastructure in Tel Aviv were directly affected by the demonstrations."
   },
   {
-    "headline": "US Senate Approves Stopgap Funding",
-    "event": "The United States Senate passed legislation to maintain federal government funding through mid-March.",
-    "context": "The measure was enacted immediately prior to the expiration of previous statutory funding authorizations.",
-    "scope": "Affects federal employees, contractors, and public operations across the United States."
+    "headline": "Democrats Secure Majority of US Governorships",
+    "event": "Democratic candidates secured a majority of executive state leadership positions following recent US midterm elections.",
+    "context": "The results alter the partisan balance of state power preceding incoming legislative sessions.",
+    "scope": "Populations across the majority of United States jurisdictions fall under updated state administrative control."
   }
 ]
