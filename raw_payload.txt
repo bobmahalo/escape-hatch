@@ -1,58 +1,78 @@
 Source: BBC World
-Headline: Burnham will call out Putin if he joins G20 via video
-Summary: The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
+Headline: Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20
+Summary: The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.
 ---
 Source: BBC World
-Headline: Israel's new foreign minister says suffering of Gazans is 'human tragedy'
-Summary: In his first major speech, Yair Lapid says the plight of Palestinians in the Strip "contributed nothing to Israel's security".
+Headline: What's at stake as Trump and Xi meet for the fourth time this year?
+Summary: Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.
 ---
 Source: BBC World
-Headline: Serbia explosion death toll rises to 14 as thousands still displaced
-Summary: The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.
+Headline: US signs trade deals with Vietnam and India at G20
+Summary: Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.
 ---
 Source: BBC World
-Headline: Smoke rises from site of Serbia blast as cause remains unclear
-Summary: The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.
+Headline: Hope and anguish as Indian miners remain trapped since Sunday
+Summary: More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.
 ---
 Source: BBC World
-Headline: A year on from Bondi shooting, a divided Australia looks for hope
-Summary: Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.
+Headline: Venezuela pardons more than 1,000 people detained over political protests
+Summary: More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.
 ---
 Source: BBC World
-Headline: Canada's former Prime Minister Paul Martin dies aged 88
-Summary: Prime Minister Mark Carney said Martin "was devoted to his country and leaves an extraordinary legacy of public service".
+Headline: South Africa's top court strikes down rape law in landmark ruling on consent
+Summary: The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.
 ---
 Source: BBC World
-Headline: Journey drummer Deen Castronovo dies aged 62
-Summary: Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.
+Headline: Oklahoma town reels after police force quits following violent traffic stop
+Summary: A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.
 ---
 Source: NPR World
-Headline: After 8 days on the lam in an Indian forest, an escaped tiger has been captured
-Summary: The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.
+Headline: Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny
+Summary: As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.
 ---
 Source: NPR World
-Headline: A return to Haiti's Hotel Oloffson
-Summary: After gang violence and fire destroyed Haiti's iconic Hotel Oloffson, the man who ran it for nearly four decades returns to the ruins – and finds a reason for hope.
+Headline: Putin tells the G20 in a video address that Russia is open to peace with Ukraine
+Summary: Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.
 ---
 Source: NPR World
-Headline: The era of globalism is over, says the Trump administration ahead of G20 summit
-Summary: The Trump administration has set an assertive America First tone for the G20 summit this week, being held at the president's own golf course.
+Headline: Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores
+Summary: Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars
 ---
 Source: NPR World
-Headline: Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital
-Summary: A wave of homemade bombings is shaking Rome's working-class neighborhoods, raising fears of a turf war among rival crime groups and exposing deeper social problems fueling the violence.
+Headline: A fake job offer led a couple into the world of Southeast Asia's scam compounds
+Summary: Thousands of people are lured into Southeast Asia's scam compounds through fake job offers. A Thai couple tells NPR how they were trafficked to Cambodia and forced to help launder money from online fraud.
 ---
 Source: NPR World
-Headline: A 116-year-old Pennsylvania woman has been named the world's oldest person
-Summary: Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.
+Headline: Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94
+Summary: Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.
 ---
 Source: NPR World
-Headline: UNRWA's interim chief fights to keep the agency alive
-Summary: UNRWA's new chief tells NPR the agency for Palestinian refugees must adapt to survive, as he faces criticism from within and challenges from outside.
+Headline: Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry
+Summary: Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.
 ---
 Source: NPR World
-Headline: Protest against Israel's new government leads to arrests
-Summary: Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.
+Headline: Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook
+Summary: World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.
+---
+Source: NPR Politics
+Headline: Putin tells the G20 in a video address that Russia is open to peace with Ukraine
+Summary: Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.
+---
+Source: NPR Politics
+Headline: Judge dismisses classified leak case against ex-FBI director James Comey
+Summary: A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three separate attempts to prosecute Comey.
+---
+Source: NPR Politics
+Headline: White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook
+Summary: The White House held an extraordinary "hearing" to weigh mortgage fraud allegations against Fed Governor Lisa Cook. She didn't participate in the hearing, which critics have dubbed a "kangaroo court."
+---
+Source: NPR Politics
+Headline: Supreme Court leaves in place laws requiring Ten Commandments in public schools
+Summary: The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version.
+---
+Source: NPR Politics
+Headline: Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook
+Summary: World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.
 ---
 Source: NPR Politics
 Headline: How midterm losses are emboldening Republicans to push back against Trump
@@ -61,24 +81,4 @@ Summary: China is a source of many of the challenges facing the Trump administra
 Source: NPR Politics
 Headline: All eyes are on Trump and Xi at the Miami G20 summit
 Summary: President Trump will meet China's President Xi Jinping again this week. They will be attending a summit of world leaders in Miami starting Monday.
----
-Source: NPR Politics
-Headline: Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp
-Summary: A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions
----
-Source: NPR Politics
-Headline: This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.
-Summary: Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, "you will have lots of opportunity."
----
-Source: NPR Politics
-Headline: He went to buy a couch; that's when he found out he could be sent back to prison
-Summary: Rodney Taylor is one of 13 people who face a return to prison after the high court limited who qualifies for compassionate release. White House clemency is the only real way to forestall their return.
----
-Source: NPR Politics
-Headline: Why AOC's Senate bid didn't come as a surprise to those who were watching
-Summary: NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid.
----
-Source: NPR Politics
-Headline: A majority of states will soon be led by Democratic governors
-Summary: In January, there will be more Democrats running states than Republicans after major wins up and down the ballot in the midterm election, raising questions about priorities amid divided government.
 ---
