@@ -1,30 +1,50 @@
 Source: BBC World
-Headline: Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20
-Summary: The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.
+Headline: Trump closes G20 summit saying Putin wants a deal, but Zelensky does not
+Summary: The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.
 ---
 Source: BBC World
-Headline: What's at stake as Trump and Xi meet for the fourth time this year?
-Summary: Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.
+Headline: G20 exposes rifts between Trump and allies on Russia
+Summary: The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.
 ---
 Source: BBC World
-Headline: US signs trade deals with Vietnam and India at G20
-Summary: Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.
+Headline: Russia and Ukraine begin largest prisoner exchange of the war
+Summary: The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.
 ---
 Source: BBC World
-Headline: Hope and anguish as Indian miners remain trapped since Sunday
-Summary: More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.
+Headline: Point at which humans can no longer keep pace with AI has begun, Anthropic says
+Summary: Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.
 ---
 Source: BBC World
-Headline: Venezuela pardons more than 1,000 people detained over political protests
-Summary: More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.
+Headline: AfD premier plans office to organise 'remigration' from eastern German state
+Summary: Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.
 ---
 Source: BBC World
-Headline: South Africa's top court strikes down rape law in landmark ruling on consent
-Summary: The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.
+Headline: Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive
+Summary: The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.
 ---
 Source: BBC World
-Headline: Oklahoma town reels after police force quits following violent traffic stop
-Summary: A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.
+Headline: Trump agrees to answer questions under oath in BBC defamation lawsuit
+Summary: The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
+---
+Source: NPR World
+Headline: Russia and Ukraine say they've exchanged 500 prisoners from each side
+Summary: Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.
+---
+Source: NPR World
+Headline: Saddam Hussein's interrogator reveals intimate details about the fallen dictator
+Summary: FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.
+---
+Source: NPR World
+Headline: Takeaways from the Trump-hosted G20 summit
+Summary: Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.
+---
+Source: NPR World
+Headline: Rescuers in India race to reach dozens trapped underground after mine blast
+Summary: The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.
+---
+Source: NPR World
+Headline: G20 begins with notable absences. And, teen to be charged as adult in Liang killing
+Summary: Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.
 ---
 Source: NPR World
 Headline: Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny
@@ -34,25 +54,25 @@ Source: NPR World
 Headline: Putin tells the G20 in a video address that Russia is open to peace with Ukraine
 Summary: Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.
 ---
-Source: NPR World
-Headline: Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores
-Summary: Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars
+Source: NPR Politics
+Headline: Supreme Court denies Washington teen's request to ban trans athletes in school sports
+Summary: For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.
 ---
-Source: NPR World
-Headline: A fake job offer led a couple into the world of Southeast Asia's scam compounds
-Summary: Thousands of people are lured into Southeast Asia's scam compounds through fake job offers. A Thai couple tells NPR how they were trafficked to Cambodia and forced to help launder money from online fraud.
+Source: NPR Politics
+Headline: BBC lawyers to question Trump under oath next month in defamation case
+Summary: While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.
 ---
-Source: NPR World
-Headline: Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94
-Summary: Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.
+Source: NPR Politics
+Headline: Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability
+Summary: Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms. 
 ---
-Source: NPR World
-Headline: Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry
-Summary: Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.
+Source: NPR Politics
+Headline: Takeaways from the Trump-hosted G20 summit
+Summary: Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.
 ---
-Source: NPR World
-Headline: Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook
-Summary: World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.
+Source: NPR Politics
+Headline: G20 begins with notable absences. And, teen to be charged as adult in Liang killing
+Summary: Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.
 ---
 Source: NPR Politics
 Headline: Putin tells the G20 in a video address that Russia is open to peace with Ukraine
@@ -61,24 +81,4 @@ Summary: Putin's rare video address at the Group of 20 summit and the outcry fro
 Source: NPR Politics
 Headline: Judge dismisses classified leak case against ex-FBI director James Comey
 Summary: A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three separate attempts to prosecute Comey.
----
-Source: NPR Politics
-Headline: White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook
-Summary: The White House held an extraordinary "hearing" to weigh mortgage fraud allegations against Fed Governor Lisa Cook. She didn't participate in the hearing, which critics have dubbed a "kangaroo court."
----
-Source: NPR Politics
-Headline: Supreme Court leaves in place laws requiring Ten Commandments in public schools
-Summary: The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version.
----
-Source: NPR Politics
-Headline: Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook
-Summary: World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.
----
-Source: NPR Politics
-Headline: How midterm losses are emboldening Republicans to push back against Trump
-Summary: China is a source of many of the challenges facing the Trump administration at the moment.
----
-Source: NPR Politics
-Headline: All eyes are on Trump and Xi at the Miami G20 summit
-Summary: President Trump will meet China's President Xi Jinping again this week. They will be attending a summit of world leaders in Miami starting Monday.
 ---

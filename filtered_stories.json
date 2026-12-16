@@ -1,32 +1,32 @@
 [
   {
-    "headline": "Israel Initiates Inquiry Into Intelligence Failures",
-    "event": "Israeli Prime Minister Gadi Eisenkot initiated an independent investigation into state intelligence failures surrounding the October 7 attacks.",
-    "context": "The action departs from the posture of former Prime Minister Benjamin Netanyahu, who declined to establish a state commission of inquiry during his tenure.",
-    "scope": "The inquiry directly impacts the leadership, protocol, and operational accountability of Israeli defense and intelligence agencies."
+    "headline": "Russia-Ukraine Conduct Major Prisoner Swap",
+    "event": "Russia and Ukraine executed a 1,000-person prisoner exchange in Belarus following bilateral talks in Abu Dhabi.",
+    "context": "The two nations have engaged in active armed conflict for nearly five years, periodically utilizing third-party mediators to negotiate captive trades.",
+    "scope": "The action directly affects 500 Russian military personnel, 500 Ukrainian military personnel, and their families."
   },
   {
-    "headline": "Venezuela Decrees Pardon For Political Detainees",
-    "event": "The government of Venezuela issued a decree pardoning more than 1,000 individuals detained during political protests.",
-    "context": "The decision follows years of domestic political instability and persistent international pressure regarding human rights abuses.",
-    "scope": "The decree directly applies to more than 1,000 imprisoned protesters and their families nationwide."
+    "headline": "G20 Summit Concludes in Miami",
+    "event": "The Group of 20 summit concluded in Florida following multilateral discussions on international security, trade, and technology.",
+    "context": "The proceedings coincided with public policy rifts between the United States, European allies, and excluded member states regarding diplomatic strategy toward Russia.",
+    "scope": "The policy outcomes directly impact economic and diplomatic relations among member states representing the world's major economies."
   },
   {
-    "headline": "United States Signs Bilateral Trade Accords",
-    "event": "The United States executed separate bilateral trade agreements with India and Vietnam at the G20 summit in Miami.",
-    "context": "The agreements were negotiated to lower import tariffs on American agricultural, defense, and aerospace exports.",
-    "scope": "The policy changes directly affect commercial export entities, manufacturing sectors, and agricultural producers in the United States, India, and Vietnam."
+    "headline": "Anthropic Asserts AI Progress Milestone",
+    "event": "Artificial intelligence firm Anthropic publicly stated that machine learning systems have begun outpacing human capability adaptation rates.",
+    "context": "Technology developers and global legislative bodies have increasingly debated the pace of advance and oversight requirements for autonomous software.",
+    "scope": "The assertion statistically affects workforce planning, technological development standards, and regulatory policy worldwide."
   },
   {
-    "headline": "South Africa Invalidates Sexual Violence Provision",
-    "event": "The Constitutional Court of South Africa struck down a statutory provision concerning legal consent in sexual violence cases.",
-    "context": "The ruling eliminates a legal loophole that previously prevented the prosecution of specific non-consensual assault cases.",
-    "scope": "The judicial precedent applies nationwide to all current and future sexual assault prosecutions within the South African legal system."
+    "headline": "Saxony-Anhalt Premier Outlines Migration Office",
+    "event": "The premier of Saxony-Anhalt announced plans to establish a government office dedicated to managing foreign population remigration.",
+    "context": "The policy proposal follows recent state-level electoral success by the Alternative for Germany party in eastern regional elections.",
+    "scope": "The proposed administrative structure directly impacts foreign nationals and resident migrant communities within the German state of Saxony-Anhalt."
   },
   {
-    "headline": "Cyberattack Halts Operations At Australian Grocer",
-    "event": "A cyberattack compromised system data and disrupted supply chain logistics at Woolworths, forcing the suspension of online retail services.",
-    "context": "The intrusion reflects a broader pattern of cyber vulnerabilities affecting critical commercial distribution and retail infrastructure.",
-    "scope": "The operational disruption directly affects nationwide food supply distribution and retail consumer access across Australia."
+    "headline": "Explosion Traps Miners in India",
+    "event": "An underground mine blast near the city of Asansol trapped dozens of workers beneath the surface.",
+    "context": "Industrial safety protocol compliance and resource extraction oversight remain ongoing issues across regional Indian mining operations.",
+    "scope": "The incident directly affects the trapped miners, emergency response personnel, and local populations in West Bengal."
   }
 ]
