@@ -1,84 +1,84 @@
 Source: BBC World
-Headline: Trump closes G20 summit saying Putin wants a deal, but Zelensky does not
-Summary: The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.
+Headline: Sara Duterte ousted as Philippines vice-president and banned from politics
+Summary: The Senate impeachment court convicts the 48-year-old of unexplained wealth.
 ---
 Source: BBC World
-Headline: G20 exposes rifts between Trump and allies on Russia
-Summary: The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.
+Headline: Israel's new government condemned for advancing plans for 3,000 settler homes
+Summary: Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is "committed to strengthening settlements”.
 ---
 Source: BBC World
-Headline: Russia and Ukraine begin largest prisoner exchange of the war
-Summary: The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.
+Headline: Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing
+Summary: Lutnick often appeared agitated during the committee hearing, accusing senators of quoting "fake news".
 ---
 Source: BBC World
-Headline: Point at which humans can no longer keep pace with AI has begun, Anthropic says
-Summary: Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.
+Headline: Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says
+Summary: The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was "taking Russia's side".
 ---
 Source: BBC World
-Headline: AfD premier plans office to organise 'remigration' from eastern German state
-Summary: Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.
+Headline: Sicily to offer €500 a month to stop young people leaving
+Summary: The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.
 ---
 Source: BBC World
-Headline: Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive
-Summary: The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.
+Headline: Five countries first to receive cash from UN loss and damage climate fund
+Summary: Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.
 ---
 Source: BBC World
-Headline: Trump agrees to answer questions under oath in BBC defamation lawsuit
-Summary: The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
+Headline: Teacher fined for taping children's mouths in Swedish preschool class
+Summary: The teacher was also found to have placed sticky notes on two of the children’s foreheads.
 ---
 Source: NPR World
-Headline: Russia and Ukraine say they've exchanged 500 prisoners from each side
-Summary: Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.
+Headline: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case
+Summary: President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.
 ---
 Source: NPR World
-Headline: Saddam Hussein's interrogator reveals intimate details about the fallen dictator
-Summary: FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.
+Headline: Philippine senators find Sara Duterte guilty of having unexplained wealth
+Summary: Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.
 ---
 Source: NPR World
-Headline: Takeaways from the Trump-hosted G20 summit
-Summary: Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.
+Headline: Four states are suing AI giants. New Mexico's attorney general explains why
+Summary: Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.
 ---
 Source: NPR World
-Headline: Rescuers in India race to reach dozens trapped underground after mine blast
-Summary: The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.
+Headline: Amid U.S. pressure, Cuba agrees to release over 700 prisoners
+Summary: As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.
 ---
 Source: NPR World
-Headline: G20 begins with notable absences. And, teen to be charged as adult in Liang killing
-Summary: Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.
+Headline: Cuba frees 700 prisoners as Trump turns up pressure
+Summary: Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats
 ---
 Source: NPR World
-Headline: Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny
-Summary: As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.
+Headline: 'Morning Edition' hosts revisit their favorite interviews of 2026
+Summary: Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.
 ---
 Source: NPR World
-Headline: Putin tells the G20 in a video address that Russia is open to peace with Ukraine
-Summary: Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.
+Headline: Greetings from India's Himalayan village dotted with 'ghost houses'
+Summary: In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them "ghost houses."
 ---
 Source: NPR Politics
-Headline: Supreme Court denies Washington teen's request to ban trans athletes in school sports
-Summary: For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.
+Headline: Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law
+Summary: After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.
 ---
 Source: NPR Politics
-Headline: BBC lawyers to question Trump under oath next month in defamation case
-Summary: While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.
+Headline: In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia
+Summary: Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.
 ---
 Source: NPR Politics
-Headline: Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability
-Summary: Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms. 
+Headline: Epstein survivor reacts to Trump's veto of Epstein transparency legislation
+Summary: NPR speaks with Dani Bensky, a survivor of Jeffrey Epstein's abuse, about President Trump's late night veto of Epstein transparency legislation.
 ---
 Source: NPR Politics
-Headline: Takeaways from the Trump-hosted G20 summit
-Summary: Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.
+Headline: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case
+Summary: President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.
 ---
 Source: NPR Politics
-Headline: G20 begins with notable absences. And, teen to be charged as adult in Liang killing
-Summary: Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.
+Headline: Federal prisons are at a breaking point. The head of the system says he has a plan
+Summary: Staff shortages at federal prisons are at what the employee union calls "a catastrophic point." NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.
 ---
 Source: NPR Politics
-Headline: Putin tells the G20 in a video address that Russia is open to peace with Ukraine
-Summary: Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.
+Headline: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal
+Summary: Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.
 ---
 Source: NPR Politics
-Headline: Judge dismisses classified leak case against ex-FBI director James Comey
-Summary: A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three separate attempts to prosecute Comey.
+Headline: Swing voters weigh in on Nvidia scandal
+Summary: As Commerce Secretary Howard Lutnick takes questions about the Nvidia scandal in the U.S. Senate, NPR checks in with swing voters to see what they think of it all.
 ---

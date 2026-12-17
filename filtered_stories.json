@@ -1,32 +1,32 @@
 [
   {
-    "headline": "Russia-Ukraine Conduct Major Prisoner Swap",
-    "event": "Russia and Ukraine executed a 1,000-person prisoner exchange in Belarus following bilateral talks in Abu Dhabi.",
-    "context": "The two nations have engaged in active armed conflict for nearly five years, periodically utilizing third-party mediators to negotiate captive trades.",
-    "scope": "The action directly affects 500 Russian military personnel, 500 Ukrainian military personnel, and their families."
+    "headline": "Philippine Senate Impeaches Vice President",
+    "event": "The Senate of the Philippines convicted Vice President Sara Duterte of amassing unexplained wealth, removing her from office and barring her from public service.",
+    "context": "Duterte was subjected to an impeachment trial following legislative investigations into undisclosed assets and financial irregularities.",
+    "scope": "The conviction immediately alters the executive leadership structure of the Philippines, affecting its population of over 115 million citizens."
   },
   {
-    "headline": "G20 Summit Concludes in Miami",
-    "event": "The Group of 20 summit concluded in Florida following multilateral discussions on international security, trade, and technology.",
-    "context": "The proceedings coincided with public policy rifts between the United States, European allies, and excluded member states regarding diplomatic strategy toward Russia.",
-    "scope": "The policy outcomes directly impact economic and diplomatic relations among member states representing the world's major economies."
+    "headline": "US Congress Overrides Presidential Veto",
+    "event": "The United States Congress enacted the Epstein transparency bill into law by achieving a two-thirds supermajority override in both legislative chambers.",
+    "context": "The action follows an executive veto issued shortly before the transparency measure was scheduled to become law.",
+    "scope": "The law mandates federal agencies to release official records regarding the Jeffrey Epstein investigative files to the public."
   },
   {
-    "headline": "Anthropic Asserts AI Progress Milestone",
-    "event": "Artificial intelligence firm Anthropic publicly stated that machine learning systems have begun outpacing human capability adaptation rates.",
-    "context": "Technology developers and global legislative bodies have increasingly debated the pace of advance and oversight requirements for autonomous software.",
-    "scope": "The assertion statistically affects workforce planning, technological development standards, and regulatory policy worldwide."
+    "headline": "Cuba Pardons Seven Hundred Detainees",
+    "event": "The Cuban government authorized the release of more than 700 prisoners, including political detainees.",
+    "context": "The pardon occurred alongside intensified diplomatic demands and military posture from the United States government.",
+    "scope": "The measure directly impacts the 700 released individuals and alters international diplomatic engagement between the United States and Cuba."
   },
   {
-    "headline": "Saxony-Anhalt Premier Outlines Migration Office",
-    "event": "The premier of Saxony-Anhalt announced plans to establish a government office dedicated to managing foreign population remigration.",
-    "context": "The policy proposal follows recent state-level electoral success by the Alternative for Germany party in eastern regional elections.",
-    "scope": "The proposed administrative structure directly impacts foreign nationals and resident migrant communities within the German state of Saxony-Anhalt."
+    "headline": "UN Climate Fund Begins Disbursements",
+    "event": "The United Nations loss and damage climate fund selected its first five recipient nations to receive financial allocations.",
+    "context": "The fund was created during international climate summits to provide capital to developing nations experiencing climate-driven economic damage.",
+    "scope": "Initial capital allocations directly impact Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu out of 119 applicant states."
   },
   {
-    "headline": "Explosion Traps Miners in India",
-    "event": "An underground mine blast near the city of Asansol trapped dozens of workers beneath the surface.",
-    "context": "Industrial safety protocol compliance and resource extraction oversight remain ongoing issues across regional Indian mining operations.",
-    "scope": "The incident directly affects the trapped miners, emergency response personnel, and local populations in West Bengal."
+    "headline": "Israel Advances West Bank Housing Construction",
+    "event": "The Israeli government advanced administrative plans for the construction of 3,000 housing units in West Bank settlements.",
+    "context": "The announcement follows policy directives from the defense ministry to expand residential infrastructure within the territory.",
+    "scope": "The policy directly affects land use and political jurisdiction across the West Bank, impacting local Palestinian and Israeli populations."
   }
 ]
