@@ -1,32 +1,32 @@
 [
   {
-    "headline": "Philippine Senate Impeaches Vice President",
-    "event": "The Senate of the Philippines convicted Vice President Sara Duterte of amassing unexplained wealth, removing her from office and barring her from public service.",
-    "context": "Duterte was subjected to an impeachment trial following legislative investigations into undisclosed assets and financial irregularities.",
-    "scope": "The conviction immediately alters the executive leadership structure of the Philippines, affecting its population of over 115 million citizens."
-  },
-  {
     "headline": "US Congress Overrides Presidential Veto",
-    "event": "The United States Congress enacted the Epstein transparency bill into law by achieving a two-thirds supermajority override in both legislative chambers.",
-    "context": "The action follows an executive veto issued shortly before the transparency measure was scheduled to become law.",
-    "scope": "The law mandates federal agencies to release official records regarding the Jeffrey Epstein investigative files to the public."
+    "event": "The United States Congress voted to override a presidential veto on legislation compelling the release of government files related to Jeffrey Epstein.",
+    "context": "The vote marks a constitutional check on executive authority following bipartisan efforts to mandate transparency in federal investigations.",
+    "scope": "The decision affects federal agencies holding the records and the public seeking access to government documents."
   },
   {
-    "headline": "Cuba Pardons Seven Hundred Detainees",
-    "event": "The Cuban government authorized the release of more than 700 prisoners, including political detainees.",
-    "context": "The pardon occurred alongside intensified diplomatic demands and military posture from the United States government.",
-    "scope": "The measure directly impacts the 700 released individuals and alters international diplomatic engagement between the United States and Cuba."
+    "headline": "EU Fines TikTok Two Billion Dollars",
+    "event": "European Union digital regulators fined TikTok 1.9 billion euros over design features classified as addictive.",
+    "context": "The penalty follows increased regulatory enforcement under European digital safety laws targeting platform features like infinite scroll and autoplay.",
+    "scope": "The ruling directly affects TikTok's operations, its parent company ByteDance, and its European user base."
   },
   {
-    "headline": "UN Climate Fund Begins Disbursements",
-    "event": "The United Nations loss and damage climate fund selected its first five recipient nations to receive financial allocations.",
-    "context": "The fund was created during international climate summits to provide capital to developing nations experiencing climate-driven economic damage.",
-    "scope": "Initial capital allocations directly impact Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu out of 119 applicant states."
+    "headline": "Philippine Senate Convicts Vice President",
+    "event": "The Philippine Senate voted to convict Vice President Sara Duterte on charges of amassing unexplained wealth.",
+    "context": "The conviction concludes an impeachment process established by the nation's constitution for removing executive officials.",
+    "scope": "The verdict results in Duterte's immediate expulsion from office and a permanent disqualification from holding public position in the Philippines."
   },
   {
-    "headline": "Israel Advances West Bank Housing Construction",
-    "event": "The Israeli government advanced administrative plans for the construction of 3,000 housing units in West Bank settlements.",
-    "context": "The announcement follows policy directives from the defense ministry to expand residential infrastructure within the territory.",
-    "scope": "The policy directly affects land use and political jurisdiction across the West Bank, impacting local Palestinian and Israeli populations."
+    "headline": "Ukraine Strikes Bridge to Crimea",
+    "event": "Ukrainian forces targeted the bridge connecting mainland Russia to the occupied Crimean peninsula, disrupting rail services.",
+    "context": "The bridge is a strategic logistical corridor utilized for military transport in the ongoing war between Russia and Ukraine.",
+    "scope": "The strike directly affects transport operations, military supply lines, and civilian transit across the Kerch Strait."
+  },
+  {
+    "headline": "German States Support AfD Assessment",
+    "event": "Twelve of Germany's 16 federal states backed the creation of a commission to examine a constitutional ban on the political party Alternative for Germany.",
+    "context": "German constitutional law allows for the prohibition of political parties deemed to pose a threat to the democratic order.",
+    "scope": "The move directly impacts the legal status of the AfD, its leadership, and its voting constituency within Germany."
   }
 ]

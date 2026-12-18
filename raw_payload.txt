@@ -1,30 +1,50 @@
 Source: BBC World
-Headline: Sara Duterte ousted as Philippines vice-president and banned from politics
-Summary: The Senate impeachment court convicts the 48-year-old of unexplained wealth.
+Headline: Ukraine strikes Russian bridge to Crimea, Russia says
+Summary: Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
 ---
 Source: BBC World
-Headline: Israel's new government condemned for advancing plans for 3,000 settler homes
-Summary: Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is "committed to strengthening settlements”.
+Headline: Justin Timberlake tells documentary he was abused as a toddler
+Summary: A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
 ---
 Source: BBC World
-Headline: Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing
-Summary: Lutnick often appeared agitated during the committee hearing, accusing senators of quoting "fake news".
+Headline: German states back commission to assess possible ban on far-right AfD
+Summary: Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.
 ---
 Source: BBC World
-Headline: Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says
-Summary: The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was "taking Russia's side".
+Headline: Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says
+Summary: The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.
 ---
 Source: BBC World
-Headline: Sicily to offer €500 a month to stop young people leaving
-Summary: The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.
+Headline: At least 15 migrants dead as dinghy hits rocks off Italian island
+Summary: Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.
 ---
 Source: BBC World
-Headline: Five countries first to receive cash from UN loss and damage climate fund
-Summary: Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.
+Headline: Black man stopped by police nearly a dozen times wins landmark Canada court case
+Summary: Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.
 ---
 Source: BBC World
-Headline: Teacher fined for taping children's mouths in Swedish preschool class
-Summary: The teacher was also found to have placed sticky notes on two of the children’s foreheads.
+Headline: Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed
+Summary: Lawyers for the disgraced former Theranos CEO have alleged evidence "central to Holmes' defence" was "suppressed" by prosecutors.
+---
+Source: NPR World
+Headline: U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'
+Summary: Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an "abiding faith in the power of multilateralism."
+---
+Source: NPR World
+Headline: As data centers boom in Brazil, some Brazilians worry about climate impacts
+Summary: Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.
+---
+Source: NPR World
+Headline: After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'
+Summary: World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.
+---
+Source: NPR World
+Headline: Britain's prime minister proposes abolishing the unelected House of Lords
+Summary: Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected "Senate of the Nations and Regions."
+---
+Source: NPR World
+Headline: The EU fines TikTok $2 billion over its 'addictive' design
+Summary: European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.
 ---
 Source: NPR World
 Headline: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case
@@ -34,51 +54,31 @@ Source: NPR World
 Headline: Philippine senators find Sara Duterte guilty of having unexplained wealth
 Summary: Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.
 ---
-Source: NPR World
-Headline: Four states are suing AI giants. New Mexico's attorney general explains why
-Summary: Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.
----
-Source: NPR World
-Headline: Amid U.S. pressure, Cuba agrees to release over 700 prisoners
-Summary: As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.
----
-Source: NPR World
-Headline: Cuba frees 700 prisoners as Trump turns up pressure
-Summary: Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats
----
-Source: NPR World
-Headline: 'Morning Edition' hosts revisit their favorite interviews of 2026
-Summary: Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.
----
-Source: NPR World
-Headline: Greetings from India's Himalayan village dotted with 'ghost houses'
-Summary: In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them "ghost houses."
+Source: NPR Politics
+Headline: Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts
+Summary: The legislation includes several other SNAP-related provisions, such as  allowing recipients to purchase hot rotisserie chickens using their food benefits.
 ---
 Source: NPR Politics
-Headline: Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law
-Summary: After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.
+Headline: Is cheaper gasoline on the way? Congress votes to make E15 legal year-round
+Summary: The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.
 ---
 Source: NPR Politics
-Headline: In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia
-Summary: Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.
+Headline: In the fight over the Epstein files, Thomas Massie gets the last word over Trump
+Summary: The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.
 ---
 Source: NPR Politics
-Headline: Epstein survivor reacts to Trump's veto of Epstein transparency legislation
-Summary: NPR speaks with Dani Bensky, a survivor of Jeffrey Epstein's abuse, about President Trump's late night veto of Epstein transparency legislation.
+Headline: The organization Charlie Kirk founded looks to a post-Trump future
+Summary: An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.
 ---
 Source: NPR Politics
-Headline: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case
-Summary: President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.
+Headline: Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing
+Summary: Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.
 ---
 Source: NPR Politics
-Headline: Federal prisons are at a breaking point. The head of the system says he has a plan
-Summary: Staff shortages at federal prisons are at what the employee union calls "a catastrophic point." NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.
+Headline: Large states say they won't enforce the federal hemp THC ban. How will that work?
+Summary: The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.
 ---
 Source: NPR Politics
-Headline: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal
-Summary: Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.
----
-Source: NPR Politics
-Headline: Swing voters weigh in on Nvidia scandal
-Summary: As Commerce Secretary Howard Lutnick takes questions about the Nvidia scandal in the U.S. Senate, NPR checks in with swing voters to see what they think of it all.
+Headline: Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss
+Summary: The killing of UnitedHealthcare CEO Brian Thompson has been described by prosecutors as a political execution. Letters from Thompson's family and Mangione's relatives detail personal devastation.
 ---
