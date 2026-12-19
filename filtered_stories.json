@@ -1,32 +1,32 @@
 [
   {
-    "headline": "US Congress Overrides Presidential Veto",
-    "event": "The United States Congress voted to override a presidential veto on legislation compelling the release of government files related to Jeffrey Epstein.",
-    "context": "The vote marks a constitutional check on executive authority following bipartisan efforts to mandate transparency in federal investigations.",
-    "scope": "The decision affects federal agencies holding the records and the public seeking access to government documents."
-  },
-  {
     "headline": "EU Fines TikTok Two Billion Dollars",
-    "event": "European Union digital regulators fined TikTok 1.9 billion euros over design features classified as addictive.",
-    "context": "The penalty follows increased regulatory enforcement under European digital safety laws targeting platform features like infinite scroll and autoplay.",
-    "scope": "The ruling directly affects TikTok's operations, its parent company ByteDance, and its European user base."
+    "event": "The European Union issued a 1.9 billion euro fine against TikTok over user interface design features.",
+    "context": "The decision follows regulatory investigations under European digital governance frameworks targeting infinite scroll and autoplay mechanisms.",
+    "scope": "The decision directly impacts TikTok operations within EU member states and alters platform design standards for its global user base."
   },
   {
-    "headline": "Philippine Senate Convicts Vice President",
-    "event": "The Philippine Senate voted to convict Vice President Sara Duterte on charges of amassing unexplained wealth.",
-    "context": "The conviction concludes an impeachment process established by the nation's constitution for removing executive officials.",
-    "scope": "The verdict results in Duterte's immediate expulsion from office and a permanent disqualification from holding public position in the Philippines."
+    "headline": "US Congress Overrides Presidential Veto",
+    "event": "The United States Congress voted to override a presidential veto on the Epstein Files Transparency Act.",
+    "context": "The legislative action follows bipartisan efforts to compel the federal government to release investigative records related to Jeffrey Epstein.",
+    "scope": "The law mandates United States federal law enforcement agencies to declassify and publish specific investigative documentation."
   },
   {
-    "headline": "Ukraine Strikes Bridge to Crimea",
-    "event": "Ukrainian forces targeted the bridge connecting mainland Russia to the occupied Crimean peninsula, disrupting rail services.",
-    "context": "The bridge is a strategic logistical corridor utilized for military transport in the ongoing war between Russia and Ukraine.",
-    "scope": "The strike directly affects transport operations, military supply lines, and civilian transit across the Kerch Strait."
+    "headline": "Romania Accuses Russia of Maritime Strikes",
+    "event": "Romania stated that Russian military forces targeted three commercial cargo ships located in NATO territory.",
+    "context": "The statement follows heightened regional security measures and military engagements along Black Sea trade routes since 2022.",
+    "scope": "The development directly affects commercial maritime transit and national defense protocols across NATO border regions."
   },
   {
-    "headline": "German States Support AfD Assessment",
-    "event": "Twelve of Germany's 16 federal states backed the creation of a commission to examine a constitutional ban on the political party Alternative for Germany.",
-    "context": "German constitutional law allows for the prohibition of political parties deemed to pose a threat to the democratic order.",
-    "scope": "The move directly impacts the legal status of the AfD, its leadership, and its voting constituency within Germany."
+    "headline": "US Congress Passes Federal Farm Bill",
+    "event": "The United States Congress passed agricultural legislation that delays proposed reductions to federal food assistance programs by two years.",
+    "context": "The passage follows extended legislative negotiations regarding federal nutritional benefit structures and nationwide bio-fuel regulations.",
+    "scope": "The policy directly affects domestic agricultural producers and millions of federal Supplemental Nutrition Assistance Program recipients."
+  },
+  {
+    "headline": "Chile Suspends Anglo American Copper Operations",
+    "event": "Environmental regulators in Chile ordered a ten-day operational suspension of an Anglo American copper mine following a material spill.",
+    "context": "The order was issued by the national environmental watchdog after investigating compliance violations east of the capital city.",
+    "scope": "The suspension directly halts production for the facility's workforce and temporarily reduces regional copper export capacity."
   }
 ]

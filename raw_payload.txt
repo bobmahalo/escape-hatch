@@ -1,37 +1,45 @@
 Source: BBC World
+Headline: Romania accuses Russia of attacking three cargo ships in Nato country's waters
+Summary: Concern has been growing across Europe over Russian moves against countries backing Ukraine.
+---
+Source: BBC World
+Headline: Ukraine says it has identified suspect in Kyiv car bomb that killed senior general
+Summary: Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.
+---
+Source: BBC World
+Headline: Anglo American copper mine in Chile ordered to suspend operations after spill
+Summary: Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.
+---
+Source: BBC World
 Headline: Ukraine strikes Russian bridge to Crimea, Russia says
 Summary: Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
 ---
 Source: BBC World
-Headline: Justin Timberlake tells documentary he was abused as a toddler
-Summary: A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
+Headline: Sydney to host William's environmental Earthshot Prize in 2027
+Summary: The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
 ---
 Source: BBC World
-Headline: German states back commission to assess possible ban on far-right AfD
-Summary: Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.
+Headline: US says thousands of Somali refugees could be deported
+Summary: The State Department claims Somali refugees present a "persistent terrorist threat" to the US.
 ---
 Source: BBC World
-Headline: Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says
-Summary: The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.
+Headline: Fiji extends state of disaster as El Niño fuels severe drought
+Summary: Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.
 ---
-Source: BBC World
-Headline: At least 15 migrants dead as dinghy hits rocks off Italian island
-Summary: Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.
+Source: NPR World
+Headline: As in-laws take their property, these widows have no time to mourn
+Summary: In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.
 ---
-Source: BBC World
-Headline: Black man stopped by police nearly a dozen times wins landmark Canada court case
-Summary: Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.
----
-Source: BBC World
-Headline: Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed
-Summary: Lawyers for the disgraced former Theranos CEO have alleged evidence "central to Holmes' defence" was "suppressed" by prosecutors.
+Source: NPR World
+Headline: In Italy, a new generation of peace activists pushes back as European countries rearm
+Summary: As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.
 ---
 Source: NPR World
 Headline: U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'
 Summary: Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an "abiding faith in the power of multilateralism."
 ---
 Source: NPR World
-Headline: As data centers boom in Brazil, some Brazilians worry about climate impacts
+Headline: Data centers are booming in Brazil. A climate fight is brewing
 Summary: Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.
 ---
 Source: NPR World
@@ -46,13 +54,21 @@ Source: NPR World
 Headline: The EU fines TikTok $2 billion over its 'addictive' design
 Summary: European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.
 ---
-Source: NPR World
-Headline: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case
-Summary: President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.
+Source: NPR Politics
+Headline: Howard Lutnick had a rough week before Congress. What did his testimony reveal?
+Summary: Commerce Secretary Howard Lutnick did himself few favors before Congress this week. But what did we actually learn from his testimony?
 ---
-Source: NPR World
-Headline: Philippine senators find Sara Duterte guilty of having unexplained wealth
-Summary: Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.
+Source: NPR Politics
+Headline: Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia
+Summary: Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the "Epstein yips." And Commerce Secretary Howard Lutnick had a rough hearing on Nvidia.
+---
+Source: NPR Politics
+Headline: House ethics panel refers Rep. Cory Mills for criminal investigation
+Summary: The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.
+---
+Source: NPR Politics
+Headline: The Nvidia scandal is coming for the Trump administration
+Summary: In the weeks since the Nvidia scandal broke, we've seen widening consequences in political, business and national security spheres.
 ---
 Source: NPR Politics
 Headline: Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts
@@ -65,20 +81,4 @@ Summary: The provision that makes up part of the 2026 farm bill could slightly l
 Source: NPR Politics
 Headline: In the fight over the Epstein files, Thomas Massie gets the last word over Trump
 Summary: The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.
----
-Source: NPR Politics
-Headline: The organization Charlie Kirk founded looks to a post-Trump future
-Summary: An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.
----
-Source: NPR Politics
-Headline: Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing
-Summary: Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.
----
-Source: NPR Politics
-Headline: Large states say they won't enforce the federal hemp THC ban. How will that work?
-Summary: The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.
----
-Source: NPR Politics
-Headline: Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss
-Summary: The killing of UnitedHealthcare CEO Brian Thompson has been described by prosecutors as a political execution. Letters from Thompson's family and Mangione's relatives detail personal devastation.
 ---
