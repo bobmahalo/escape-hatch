@@ -1,32 +1,32 @@
 [
   {
-    "headline": "EU Fines TikTok Two Billion Dollars",
-    "event": "The European Union issued a 1.9 billion euro fine against TikTok over user interface design features.",
-    "context": "The decision follows regulatory investigations under European digital governance frameworks targeting infinite scroll and autoplay mechanisms.",
-    "scope": "The decision directly impacts TikTok operations within EU member states and alters platform design standards for its global user base."
+    "headline": "Mass Demonstrations Conducted in Beirut",
+    "event": "Supporters of Hezbollah gathered in Beirut for mass anti-government demonstrations.",
+    "context": "The rally occurs amid escalating power struggles and political confrontation between Hezbollah and the Lebanese state.",
+    "scope": "The population of Beirut and political governance structures within Lebanon are directly affected."
   },
   {
-    "headline": "US Congress Overrides Presidential Veto",
-    "event": "The United States Congress voted to override a presidential veto on the Epstein Files Transparency Act.",
-    "context": "The legislative action follows bipartisan efforts to compel the federal government to release investigative records related to Jeffrey Epstein.",
-    "scope": "The law mandates United States federal law enforcement agencies to declassify and publish specific investigative documentation."
+    "headline": "Rail Service Halted on Crimean Bridge",
+    "event": "Ukrainian strikes targeted the Crimean Bridge, forcing authorities to suspend rail traffic for structural inspections.",
+    "context": "The bridge serves as a primary logistical transport corridor for Russian forces and civilian transit to the Crimean peninsula.",
+    "scope": "Rail commuters, commercial transport operators, and military logistics channels in the region are affected."
   },
   {
-    "headline": "Romania Accuses Russia of Maritime Strikes",
-    "event": "Romania stated that Russian military forces targeted three commercial cargo ships located in NATO territory.",
-    "context": "The statement follows heightened regional security measures and military engagements along Black Sea trade routes since 2022.",
-    "scope": "The development directly affects commercial maritime transit and national defense protocols across NATO border regions."
+    "headline": "Anti-Government Demonstrations Expand in Israel",
+    "event": "Protesters blocked major highways and lit fires during demonstrations against Prime Minister Gadi Eisenkot's administration.",
+    "context": "The rallies follow public calls from former Prime Minister Benjamin Netanyahu opposing the current government's policy direction.",
+    "scope": "Citizens, commuters, and public safety personnel across Israel are directly affected."
   },
   {
-    "headline": "US Congress Passes Federal Farm Bill",
-    "event": "The United States Congress passed agricultural legislation that delays proposed reductions to federal food assistance programs by two years.",
-    "context": "The passage follows extended legislative negotiations regarding federal nutritional benefit structures and nationwide bio-fuel regulations.",
-    "scope": "The policy directly affects domestic agricultural producers and millions of federal Supplemental Nutrition Assistance Program recipients."
+    "headline": "US Orders Deportation of Somali Refugees",
+    "event": "United States Secretary of State Marco Rubio issued an administrative order designating a cohort of Somali refugees for deportation.",
+    "context": "The official directive classified the targeted group of refugees as a foreign policy threat to the United States.",
+    "scope": "More than 4,400 Somali nationals currently residing in the United States under refugee status are directly affected."
   },
   {
-    "headline": "Chile Suspends Anglo American Copper Operations",
-    "event": "Environmental regulators in Chile ordered a ten-day operational suspension of an Anglo American copper mine following a material spill.",
-    "context": "The order was issued by the national environmental watchdog after investigating compliance violations east of the capital city.",
-    "scope": "The suspension directly halts production for the facility's workforce and temporarily reduces regional copper export capacity."
+    "headline": "Jordan Carries Out Mass Execution",
+    "event": "Jordanian authorities executed nine men, including three individuals convicted in connection with a fatal church shooting.",
+    "context": "The executions represent the largest capital punishment event carried out by the nation in nearly ten years.",
+    "scope": "The nine executed individuals, their legal representatives, and the judicial system of Jordan are directly involved."
   }
 ]

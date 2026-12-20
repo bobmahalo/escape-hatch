@@ -1,30 +1,46 @@
 Source: BBC World
-Headline: Romania accuses Russia of attacking three cargo ships in Nato country's waters
-Summary: Concern has been growing across Europe over Russian moves against countries backing Ukraine.
+Headline: Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
+Summary: The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
 ---
 Source: BBC World
-Headline: Ukraine says it has identified suspect in Kyiv car bomb that killed senior general
-Summary: Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.
+Headline: Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
+Summary: Services across the bridge have been suspended as officials inspect the structure for damage.
 ---
 Source: BBC World
-Headline: Anglo American copper mine in Chile ordered to suspend operations after spill
-Summary: Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.
+Headline: Israeli PM Eisenkot says government 'will not surrender' after protests turn violent
+Summary: Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
 ---
 Source: BBC World
-Headline: Ukraine strikes Russian bridge to Crimea, Russia says
-Summary: Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
+Headline: Serbia seeks international help to investigate factory explosion
+Summary: Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
 ---
 Source: BBC World
-Headline: Sydney to host William's environmental Earthshot Prize in 2027
-Summary: The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
+Headline: Maldives says it has documents showing historic claim to Chagos Islands
+Summary: Its government releases documents dating back to the 16th Century it says support the historic claim.
 ---
 Source: BBC World
-Headline: US says thousands of Somali refugees could be deported
-Summary: The State Department claims Somali refugees present a "persistent terrorist threat" to the US.
+Headline: Jordan executes three men over deadly church shooting
+Summary: They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.
 ---
 Source: BBC World
-Headline: Fiji extends state of disaster as El Niño fuels severe drought
-Summary: Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.
+Headline: Iran bans sale of GTA 6 over violence and nudity
+Summary: The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.
+---
+Source: NPR World
+Headline: Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine
+Summary: Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.
+---
+Source: NPR World
+Headline: Hezbollah supporters stream into Beirut for anti-government protest
+Summary: Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.
+---
+Source: NPR World
+Headline: Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office
+Summary: Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.
+---
+Source: NPR World
+Headline: Rare reporting from inside Sudan's Darfur region amid civil war
+Summary: NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.
 ---
 Source: NPR World
 Headline: As in-laws take their property, these widows have no time to mourn
@@ -38,47 +54,31 @@ Source: NPR World
 Headline: U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'
 Summary: Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an "abiding faith in the power of multilateralism."
 ---
-Source: NPR World
-Headline: Data centers are booming in Brazil. A climate fight is brewing
-Summary: Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.
----
-Source: NPR World
-Headline: After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'
-Summary: World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.
----
-Source: NPR World
-Headline: Britain's prime minister proposes abolishing the unelected House of Lords
-Summary: Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected "Senate of the Nations and Regions."
----
-Source: NPR World
-Headline: The EU fines TikTok $2 billion over its 'addictive' design
-Summary: European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.
+Source: NPR Politics
+Headline: Senate burns the midnight oil in last gasp of 119th Congress
+Summary: The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.
 ---
 Source: NPR Politics
-Headline: Howard Lutnick had a rough week before Congress. What did his testimony reveal?
-Summary: Commerce Secretary Howard Lutnick did himself few favors before Congress this week. But what did we actually learn from his testimony?
+Headline: Politics chat: Republicans break with Trump on the Epstein files
+Summary: Despite setbacks delivered by Congressional Republicans, President Trump says he sees no change to his influence in the GOP.
 ---
 Source: NPR Politics
-Headline: Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia
-Summary: Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the "Epstein yips." And Commerce Secretary Howard Lutnick had a rough hearing on Nvidia.
+Headline: 4 million Americans have no vote in Congress. Who represents them?
+Summary: Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.
 ---
 Source: NPR Politics
-Headline: House ethics panel refers Rep. Cory Mills for criminal investigation
-Summary: The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.
+Headline: Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office
+Summary: Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.
 ---
 Source: NPR Politics
-Headline: The Nvidia scandal is coming for the Trump administration
-Summary: In the weeks since the Nvidia scandal broke, we've seen widening consequences in political, business and national security spheres.
+Headline: A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know
+Summary: Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.
 ---
 Source: NPR Politics
-Headline: Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts
-Summary: The legislation includes several other SNAP-related provisions, such as  allowing recipients to purchase hot rotisserie chickens using their food benefits.
+Headline: Tense moments at Turning Point USA's 'America Fest'
+Summary: Tense moments for Vice President JD Vance when he spoke at Turning Point USA's annual America Fest conference, where thousands of young conservatives are meeting to discuss the future of the Republican party.
 ---
 Source: NPR Politics
-Headline: Is cheaper gasoline on the way? Congress votes to make E15 legal year-round
-Summary: The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.
----
-Source: NPR Politics
-Headline: In the fight over the Epstein files, Thomas Massie gets the last word over Trump
-Summary: The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.
+Headline: Rubio says Somali refugees are a 'threat,' moves to deport thousands
+Summary: Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.
 ---
