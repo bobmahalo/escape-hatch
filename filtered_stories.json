@@ -1,32 +1,32 @@
 [
   {
-    "headline": "Mass Demonstrations Conducted in Beirut",
-    "event": "Supporters of Hezbollah gathered in Beirut for mass anti-government demonstrations.",
-    "context": "The rally occurs amid escalating power struggles and political confrontation between Hezbollah and the Lebanese state.",
-    "scope": "The population of Beirut and political governance structures within Lebanon are directly affected."
+    "headline": "US Congress Enacts AI Chip Restrictions",
+    "event": "The United States Congress passed legislation establishing restrictions on the export of advanced semiconductor technology and manufacturing equipment to foreign adversaries.",
+    "context": "The measure responds to congressional concerns regarding maintainance of technological edge in microchip development relative to China following recent supply chain scandals.",
+    "scope": "The legislation directly impacts international semiconductor manufacturers, United States technology exporters, and foreign commercial entities."
   },
   {
-    "headline": "Rail Service Halted on Crimean Bridge",
-    "event": "Ukrainian strikes targeted the Crimean Bridge, forcing authorities to suspend rail traffic for structural inspections.",
-    "context": "The bridge serves as a primary logistical transport corridor for Russian forces and civilian transit to the Crimean peninsula.",
-    "scope": "Rail commuters, commercial transport operators, and military logistics channels in the region are affected."
+    "headline": "Israeli Strikes In Gaza Kill Seven",
+    "event": "Israeli military strikes in Gaza resulted in seven reported fatalities, including one child inside a closed United Nations facility.",
+    "context": "The Israeli military reported the operation targeted Hamas personnel following discussions between political figures and the Board of Peace.",
+    "scope": "The incident directly affects residents of Gaza and local humanitarian infrastructure."
   },
   {
-    "headline": "Anti-Government Demonstrations Expand in Israel",
-    "event": "Protesters blocked major highways and lit fires during demonstrations against Prime Minister Gadi Eisenkot's administration.",
-    "context": "The rallies follow public calls from former Prime Minister Benjamin Netanyahu opposing the current government's policy direction.",
-    "scope": "Citizens, commuters, and public safety personnel across Israel are directly affected."
+    "headline": "Mass Protests Occur Across Israeli Cities",
+    "event": "Demonstrators blocked major roadways in Israel during large-scale public rallies against the administration of Prime Minister Gadi Eisenkot.",
+    "context": "The actions mark the largest public protest in the country since Prime Minister Eisenkot assumed office earlier in the month.",
+    "scope": "The movement directly impacts Israeli transportation infrastructure and domestic political governance."
   },
   {
-    "headline": "US Orders Deportation of Somali Refugees",
-    "event": "United States Secretary of State Marco Rubio issued an administrative order designating a cohort of Somali refugees for deportation.",
-    "context": "The official directive classified the targeted group of refugees as a foreign policy threat to the United States.",
-    "scope": "More than 4,400 Somali nationals currently residing in the United States under refugee status are directly affected."
+    "headline": "Hezbollah Demonstrators Rally In Beirut",
+    "event": "Thousands of Hezbollah supporters conducted anti-government demonstrations in the Lebanese capital of Beirut.",
+    "context": "The assembly occurred during an intensification of political power disputes between Hezbollah and Lebanese state authorities.",
+    "scope": "The event directly affects the civil infrastructure of Beirut and national political alignment in Lebanon."
   },
   {
-    "headline": "Jordan Carries Out Mass Execution",
-    "event": "Jordanian authorities executed nine men, including three individuals convicted in connection with a fatal church shooting.",
-    "context": "The executions represent the largest capital punishment event carried out by the nation in nearly ten years.",
-    "scope": "The nine executed individuals, their legal representatives, and the judicial system of Jordan are directly involved."
+    "headline": "Greenland Establishes Sovereign Security Plan",
+    "event": "Prime Minister Jens-Frederik Nielsen announced Greenland established operational contingency plans regarding potential executive actions by the United States.",
+    "context": "The statement followed the military detention of Venezuela's head of state by United States forces.",
+    "scope": "The policy directly impacts bilateral diplomatic policy between Greenland and the United States."
   }
 ]

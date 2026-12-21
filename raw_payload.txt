@@ -1,30 +1,42 @@
 Source: BBC World
-Headline: Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
-Summary: The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
+Headline: US Congress passes AI chip export restrictions in wake of Nvidia scandal
+Summary: Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
 ---
 Source: BBC World
-Headline: Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
-Summary: Services across the bridge have been suspended as officials inspect the structure for damage.
+Headline: Ukrainians in 'tormented city' see life upended by Russian strikes
+Summary: Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.
 ---
 Source: BBC World
-Headline: Israeli PM Eisenkot says government 'will not surrender' after protests turn violent
-Summary: Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
+Headline: Large mosaic unearthed at school where Aristotle taught Alexander the Great
+Summary: Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
 ---
 Source: BBC World
-Headline: Serbia seeks international help to investigate factory explosion
-Summary: Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
+Headline: Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace
+Summary: Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.
 ---
 Source: BBC World
-Headline: Maldives says it has documents showing historic claim to Chagos Islands
-Summary: Its government releases documents dating back to the 16th Century it says support the historic claim.
+Headline: Two polar bears killed in Iceland after rare sighting in country
+Summary: The animals, thought to be mother and cub, were shot as they were "unpredictable predators", police said.
 ---
 Source: BBC World
-Headline: Jordan executes three men over deadly church shooting
-Summary: They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.
+Headline: Drug-carrying drones leave India's Punjab gripped by fear and addiction
+Summary: As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.
 ---
 Source: BBC World
-Headline: Iran bans sale of GTA 6 over violence and nudity
-Summary: The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.
+Headline: Greenland's PM says plan made in case he was seized by US
+Summary: Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.
+---
+Source: NPR World
+Headline: Trump calls Taiwan chips 'made in China,' raising U.S. policy questions
+Summary: Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists "Made in Taiwan is Made in Taiwan."
+---
+Source: NPR World
+Headline: 3 people survive U.S. strike on boat in Eastern Pacific
+Summary: Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 "narcoterrorists."
+---
+Source: NPR World
+Headline: Hunger and child malnutrition worsening in Haiti, aid worker warns
+Summary: NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.
 ---
 Source: NPR World
 Headline: Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine
@@ -42,43 +54,31 @@ Source: NPR World
 Headline: Rare reporting from inside Sudan's Darfur region amid civil war
 Summary: NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.
 ---
-Source: NPR World
-Headline: As in-laws take their property, these widows have no time to mourn
-Summary: In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.
----
-Source: NPR World
-Headline: In Italy, a new generation of peace activists pushes back as European countries rearm
-Summary: As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.
----
-Source: NPR World
-Headline: U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'
-Summary: Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an "abiding faith in the power of multilateralism."
+Source: NPR Politics
+Headline: Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill
+Summary: The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.
 ---
 Source: NPR Politics
-Headline: Senate burns the midnight oil in last gasp of 119th Congress
-Summary: The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.
+Headline: Two political journalists on what the next year could hold for President Trump
+Summary: NPR's Scott Detrow talks with New Yorker writer Susan Glasser and Mark Liebovich of The Atlantic on whether President Trump has lost control of the GOP and what the coming year might look like.
 ---
 Source: NPR Politics
-Headline: Politics chat: Republicans break with Trump on the Epstein files
-Summary: Despite setbacks delivered by Congressional Republicans, President Trump says he sees no change to his influence in the GOP.
+Headline: A college multicultural center was shut after a DEI ban. Students keep its memory alive
+Summary: After Texas passed anti-DEI laws in 2023, its flagship public university closed a beloved student multicultural center. Students hope the changing political tides might help the fight to get it back.
 ---
 Source: NPR Politics
-Headline: 4 million Americans have no vote in Congress. Who represents them?
-Summary: Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.
+Headline: The lawsuits are starting. When could we see more Epstein files?
+Summary: Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.
 ---
 Source: NPR Politics
-Headline: Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office
-Summary: Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.
+Headline: GOP-led Congress tackles its last priorities. And, Israel's protests turn violent
+Summary: Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.
 ---
 Source: NPR Politics
-Headline: A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know
-Summary: Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.
+Headline: Trump faces pushback from his own party on major issues
+Summary: The end of the congressional term came with unusual pushback on President Trump from members of his own party. Will it last?
 ---
 Source: NPR Politics
-Headline: Tense moments at Turning Point USA's 'America Fest'
-Summary: Tense moments for Vice President JD Vance when he spoke at Turning Point USA's annual America Fest conference, where thousands of young conservatives are meeting to discuss the future of the Republican party.
----
-Source: NPR Politics
-Headline: Rubio says Somali refugees are a 'threat,' moves to deport thousands
-Summary: Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.
+Headline: GOP strategist on how Trump might adjust as Democrats take control of Congress
+Summary: How will President Trump adjust his strategy and style of governance now that he has lost control of Congress? Leila Fadel asks GOP strategist Ron Bonjean.
 ---
