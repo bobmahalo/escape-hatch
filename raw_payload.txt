@@ -1,30 +1,50 @@
 Source: BBC World
-Headline: US Congress passes AI chip export restrictions in wake of Nvidia scandal
-Summary: Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
+Headline: Trump confirms deal to sell historic building near White House to his library foundation
+Summary: Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
 ---
 Source: BBC World
-Headline: Ukrainians in 'tormented city' see life upended by Russian strikes
-Summary: Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.
+Headline: What we know about Ukraine's new ballistic missile
+Summary: President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
 ---
 Source: BBC World
-Headline: Large mosaic unearthed at school where Aristotle taught Alexander the Great
-Summary: Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
+Headline: Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+Summary: The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
 ---
 Source: BBC World
-Headline: Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace
-Summary: Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.
+Headline: Six members of Maradona's medical team guilty of contributing to his death
+Summary: Maradona died while recovering at home from brain surgery to remove a blood clot.
 ---
 Source: BBC World
-Headline: Two polar bears killed in Iceland after rare sighting in country
-Summary: The animals, thought to be mother and cub, were shot as they were "unpredictable predators", police said.
+Headline: China and EU criticise US move to restrict AI chip exports
+Summary: Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.
 ---
 Source: BBC World
-Headline: Drug-carrying drones leave India's Punjab gripped by fear and addiction
-Summary: As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.
+Headline: Serbia blast death toll rises to 20 as Russia continues to deny involvement
+Summary: Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are "baseless".
 ---
 Source: BBC World
-Headline: Greenland's PM says plan made in case he was seized by US
-Summary: Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.
+Headline: New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda
+Summary: Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
+---
+Source: NPR World
+Headline: As famine looms, the people of the world's youngest nation are losing hope
+Summary: Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.
+---
+Source: NPR World
+Headline: China warns of countermeasures if U.S. enacts Congress' AI export controls
+Summary: Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.
+---
+Source: NPR World
+Headline: North Korean leader Kim calls for further expansion of nuclear forces in 2027
+Summary: The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.
+---
+Source: NPR World
+Headline: Australia says criminal groups, not state actors, are behind a wave of cyberattacks
+Summary: Officials believe the hackers seek financial gain, not widespread disruption.
+---
+Source: NPR World
+Headline: 119th Congress comes to a close. And, Trump aims to expand federal childcare program
+Summary: The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.
 ---
 Source: NPR World
 Headline: Trump calls Taiwan chips 'made in China,' raising U.S. policy questions
@@ -34,51 +54,31 @@ Source: NPR World
 Headline: 3 people survive U.S. strike on boat in Eastern Pacific
 Summary: Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 "narcoterrorists."
 ---
-Source: NPR World
-Headline: Hunger and child malnutrition worsening in Haiti, aid worker warns
-Summary: NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.
----
-Source: NPR World
-Headline: Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine
-Summary: Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.
----
-Source: NPR World
-Headline: Hezbollah supporters stream into Beirut for anti-government protest
-Summary: Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.
----
-Source: NPR World
-Headline: Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office
-Summary: Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.
----
-Source: NPR World
-Headline: Rare reporting from inside Sudan's Darfur region amid civil war
-Summary: NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.
+Source: NPR Politics
+Headline: Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation
+Summary: Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.
 ---
 Source: NPR Politics
-Headline: Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill
-Summary: The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.
+Headline: Stalled rule at secretive export control office highlights U.S. AI chips dysfunction
+Summary: Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.
 ---
 Source: NPR Politics
-Headline: Two political journalists on what the next year could hold for President Trump
-Summary: NPR's Scott Detrow talks with New Yorker writer Susan Glasser and Mark Liebovich of The Atlantic on whether President Trump has lost control of the GOP and what the coming year might look like.
+Headline: 119th Congress comes to a close. And, Trump aims to expand federal childcare program
+Summary: The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.
 ---
 Source: NPR Politics
-Headline: A college multicultural center was shut after a DEI ban. Students keep its memory alive
-Summary: After Texas passed anti-DEI laws in 2023, its flagship public university closed a beloved student multicultural center. Students hope the changing political tides might help the fight to get it back.
+Headline: Jury convicts shooter in Buffalo market killing of hate crimes, murder
+Summary: A jury found Payton Gendron guilty of murder and hate crimes charges in connection with a 2022 mass shooting at a Buffalo, New York, supermarket in a predominantly Black part of the city.
 ---
 Source: NPR Politics
-Headline: The lawsuits are starting. When could we see more Epstein files?
-Summary: Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.
+Headline: AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder
+Summary: AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.
 ---
 Source: NPR Politics
-Headline: GOP-led Congress tackles its last priorities. And, Israel's protests turn violent
-Summary: Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.
+Headline: The legacy of the outgoing Congress? Little legislation and waning power, experts say
+Summary: Lawmakers returned home this week after a session that by many measures, fell short of the once lofty expectations that Republicans envisioned after securing unified control of Washington two years ago.
 ---
 Source: NPR Politics
-Headline: Trump faces pushback from his own party on major issues
-Summary: The end of the congressional term came with unusual pushback on President Trump from members of his own party. Will it last?
----
-Source: NPR Politics
-Headline: GOP strategist on how Trump might adjust as Democrats take control of Congress
-Summary: How will President Trump adjust his strategy and style of governance now that he has lost control of Congress? Leila Fadel asks GOP strategist Ron Bonjean.
+Headline: 2028's presidential swing states could be larger after Democrats won big this year
+Summary: There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map.
 ---
