@@ -1,32 +1,32 @@
 [
   {
-    "headline": "Ukraine Deploys Domestic Ballistic Missile",
-    "event": "Ukraine executed a strike on a Russian target using its first domestically produced ballistic missile.",
-    "context": "The strike occurred during prolonged military engagement between the two nations ahead of proposed temporary ceasefire talks.",
-    "scope": "The development directly affects military operational capabilities and infrastructure within the combat zone."
+    "headline": "Russian Strikes Cause Ukrainian Blackouts",
+    "event": "Russian military strikes killed 14 civilians and interrupted electricity service to thousands of residents in Kyiv.",
+    "context": "The attacks occurred immediately prior to a proposed holiday ceasefire during the ongoing armed conflict.",
+    "scope": "Thousands of Ukrainian civilians in Kyiv and Zaporizhzhia face power disruptions and physical infrastructure damage."
   },
   {
-    "headline": "China Responds To US Technology Controls",
-    "event": "China warned of regulatory countermeasures following new United States legislation restricting artificial intelligence chip exports.",
-    "context": "The United States government enacted policy measures intended to limit foreign access to advanced semiconductor hardware.",
-    "scope": "The policy affects global technology supply networks, hardware manufacturers, and international software developers."
+    "headline": "United States Postpones Iran Action",
+    "event": "U.S. President Trump and Israeli Prime Minister Eisenkot announced there are no immediate plans for military action against Iran.",
+    "context": "The bilateral meeting follows recent leadership changes in Israel and ongoing geopolitical security tensions.",
+    "scope": "Diplomatic, military, and civilian populations in the United States, Israel, and Iran."
   },
   {
-    "headline": "North Korea Orders Nuclear Force Expansion",
-    "event": "North Korea directed a further expansion of its nuclear weapons force planned for 2027.",
-    "context": "The policy declaration follows multiple tests of intermediate-range ballistic missiles over the preceding year.",
-    "scope": "The mandate impacts regional defense postures and strategic planning across East Asia."
+    "headline": "Serbia Selects New Prime Minister",
+    "event": "Serbia's student movement designated former central bank governor Dejan \u0160o\u0161ki\u0107 as prime minister.",
+    "context": "The decision resolves a two-month leadership vacuum following the removal of former President Aleksandar Vu\u010di\u0107.",
+    "scope": "The government administration and public institutions of Serbia."
   },
   {
-    "headline": "Israeli Prime Minister Meets US President",
-    "event": "Israeli Prime Minister Gadi Eisenkot traveled to the United States to conduct talks with President Donald Trump regarding Iran.",
-    "context": "The meeting represents the initial strategic exchange between the newly appointed Israeli leadership and the administration.",
-    "scope": "The policy discussions affect regional security arrangements and diplomatic relations in the Middle East."
+    "headline": "North Korea Mandates Nuclear Expansion",
+    "event": "North Korean leader Kim Jong Un ordered an expansion of the nation's nuclear arsenal during a year-end party conference.",
+    "context": "The directive follows year-long ballistic missile tests designed to counter regional air defense systems.",
+    "scope": "Defense forces and populations across East Asia, primarily South Korea and Japan."
   },
   {
-    "headline": "Serbian Explosion Death Toll Reaches Twenty",
-    "event": "The death toll from an explosion in Serbia increased to 20 while authorities investigate suspected sabotage.",
-    "context": "The investigation generated diplomatic friction following Russian statements denying involvement in the incident.",
-    "scope": "The event directly impacts Eastern European regional security monitoring and local emergency management."
+    "headline": "Protesters Block Beirut Airport Access",
+    "event": "Hezbollah supporters obstructed primary access roads to Beirut's international airport during demonstrations against militia disarmament.",
+    "context": "Demonstrations escalated in response to political initiatives targeting the paramilitary group's armed status.",
+    "scope": "Air travelers, commercial logistics networks, and residents in metropolitan Beirut."
   }
 ]
