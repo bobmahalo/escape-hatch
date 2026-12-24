@@ -1,32 +1,32 @@
 [
   {
-    "headline": "Russian Strikes Cause Ukrainian Blackouts",
-    "event": "Russian military strikes killed 14 civilians and interrupted electricity service to thousands of residents in Kyiv.",
-    "context": "The attacks occurred immediately prior to a proposed holiday ceasefire during the ongoing armed conflict.",
-    "scope": "Thousands of Ukrainian civilians in Kyiv and Zaporizhzhia face power disruptions and physical infrastructure damage."
+    "headline": "Temporary Ceasefire Enacted in Ukraine",
+    "event": "Russia and Ukraine initiated a temporary holiday ceasefire while exchanging reports of minor localized violations.",
+    "context": "The temporary pause follows extended combat operations since the onset of Russia's full-scale invasion of Ukraine in 2022.",
+    "scope": "Active military personnel along the frontline and civilian populations across Ukraine."
   },
   {
-    "headline": "United States Postpones Iran Action",
-    "event": "U.S. President Trump and Israeli Prime Minister Eisenkot announced there are no immediate plans for military action against Iran.",
-    "context": "The bilateral meeting follows recent leadership changes in Israel and ongoing geopolitical security tensions.",
-    "scope": "Diplomatic, military, and civilian populations in the United States, Israel, and Iran."
+    "headline": "US-China Trade Truce Extended",
+    "event": "The United States and China agreed to extend their bilateral trade truce for an additional six months, maintaining lower tariff rates.",
+    "context": "The extension follows economic friction between the two nations regarding tech export controls and supply chains for critical rare earth minerals.",
+    "scope": "Global manufacturing sectors, international trade networks, and commercial consumers in the United States and China."
   },
   {
-    "headline": "Serbia Selects New Prime Minister",
-    "event": "Serbia's student movement designated former central bank governor Dejan \u0160o\u0161ki\u0107 as prime minister.",
-    "context": "The decision resolves a two-month leadership vacuum following the removal of former President Aleksandar Vu\u010di\u0107.",
-    "scope": "The government administration and public institutions of Serbia."
+    "headline": "Fatal Bombing at Pakistan Funeral",
+    "event": "A suicide attack at a funeral in Khyber Pakhtunkhwa province, Pakistan, killed at least 27 people and wounded 20 others.",
+    "context": "Northwestern Pakistan has experienced ongoing militant violence and targeted attacks in recent years.",
+    "scope": "Local residents, emergency responders, and community members in Khyber Pakhtunkhwa, Pakistan."
   },
   {
-    "headline": "North Korea Mandates Nuclear Expansion",
-    "event": "North Korean leader Kim Jong Un ordered an expansion of the nation's nuclear arsenal during a year-end party conference.",
-    "context": "The directive follows year-long ballistic missile tests designed to counter regional air defense systems.",
-    "scope": "Defense forces and populations across East Asia, primarily South Korea and Japan."
+    "headline": "Taliban Bans Female Polio Vaccinators",
+    "event": "The Taliban administration decreed that female healthcare workers are prohibited from administering polio vaccines in Afghanistan.",
+    "context": "The directive aligns with a series of restrictions imposed on female public employment and education since the Taliban regained power in 2021.",
+    "scope": "Female healthcare workers and pediatric populations requiring polio immunizations across Afghanistan."
   },
   {
-    "headline": "Protesters Block Beirut Airport Access",
-    "event": "Hezbollah supporters obstructed primary access roads to Beirut's international airport during demonstrations against militia disarmament.",
-    "context": "Demonstrations escalated in response to political initiatives targeting the paramilitary group's armed status.",
-    "scope": "Air travelers, commercial logistics networks, and residents in metropolitan Beirut."
+    "headline": "SpaceX Restricts Ukrainian Satellite Speeds",
+    "event": "SpaceX restricted Starlink satellite internet speeds in Ukraine, citing unauthorized military drone integration.",
+    "context": "Starlink has served as critical communication infrastructure for Ukrainian military and civilian services since early 2022.",
+    "scope": "Defense personnel, frontline operators, and communications infrastructure reliant on Starlink in Ukraine."
   }
 ]

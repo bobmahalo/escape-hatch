@@ -1,58 +1,74 @@
 Source: BBC World
-Headline: Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches
-Summary: Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
+Headline: Zelensky and Putin say truce largely holding as Ukraine and allies call for extension
+Summary: The Ukrainian leader said the situation was "calm in most sectors" while his Russian counterpart said "minor violations" were of "no significant consequence".
 ---
 Source: BBC World
-Headline: Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96
-Summary: Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.
+Headline: Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare
+Summary: In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
 ---
 Source: BBC World
-Headline: Hezbollah supporters disrupt Beirut airport access as protests intensify
-Summary: Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
+Headline: At least 19 people killed in suicide bombing at Pakistan funeral
+Summary: Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
 ---
 Source: BBC World
-Headline: Anthropic's internal AI agents could cheat safety controls, report says
-Summary: Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.
+Headline: Belgium's king uses Christmas message to call for end to political crisis
+Summary: King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.
 ---
 Source: BBC World
-Headline: Serbia's student movement finally agrees choice for PM two months after ousting Vučić
-Summary: As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.
+Headline: Sale of Meta smart glasses banned in Netherlands
+Summary: Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
 ---
 Source: BBC World
-Headline: Finland says unmanned object shot down after crossing eastern border with Russia
-Summary: Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.
+Headline: Nasa shares image of 'Christmas Tree' star cluster on holiday eve
+Summary: The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
 ---
 Source: BBC World
-Headline: No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
-Summary: In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
+Headline: Australian mainland set for first white Christmas in 20 years
+Summary: Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.
 ---
 Source: NPR World
-Headline: Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel
-Summary: Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.
+Headline: Russia and Ukraine accuse each other of violating Christmas ceasefire
+Summary: Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.
 ---
 Source: NPR World
-Headline: Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump
-Summary: NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.
+Headline: Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia
+Summary: Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.
 ---
 Source: NPR World
-Headline: Did your holiday flight get delayed or canceled? Here's what to do first
-Summary: Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.
+Headline: Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan
+Summary: A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.
 ---
 Source: NPR World
-Headline: Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran
-Summary: Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.
+Headline: Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'
+Summary: Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.
 ---
 Source: NPR World
-Headline: As famine looms, the people of the world's youngest nation are losing hope
-Summary: Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.
+Headline: Legislation aimed at curbing chip sales to adversaries draws concerns
+Summary: A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.
 ---
 Source: NPR World
-Headline: China warns of countermeasures if U.S. enacts Congress' AI export controls
-Summary: Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.
+Headline: Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war
+Summary: NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas under Russia's full-scale invasion.
 ---
 Source: NPR World
-Headline: North Korean leader Kim calls for further expansion of nuclear forces in 2027
-Summary: The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.
+Headline: U.S. and China agree to extend their trade truce for 6 months
+Summary: The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.
+---
+Source: NPR Politics
+Headline: AI threatens security online, but these secret Cold War broadcasts remain uncrackable
+Summary: Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.
+---
+Source: NPR Politics
+Headline: After Democrats won big in the midterms, there could be more swing states in 2028
+Summary: With the presidential election kick-off looming and a significant midterm election shift toward Democrats in the rearview mirror, the map of swing states may be evolving.
+---
+Source: NPR Politics
+Headline: U.S. and China agree to extend their trade truce for 6 months
+Summary: The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.
+---
+Source: NPR Politics
+Headline: Red Cross HQ deal puts Trump's presidential library foundation in the spotlight
+Summary: Presidential library foundations do not have to disclose their donors. Democrats have many questions about Trump's foundation, and are poised to use their oversight powers to press for answers.
 ---
 Source: NPR Politics
 Headline: Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II
@@ -65,20 +81,4 @@ Summary: Trump and Eisenkot say they don't plan to strike Iran any time soon. An
 Source: NPR Politics
 Headline: Groups raise concerns about Trump's plan to sell Red Cross building to his foundation
 Summary: The General Services Administration has agreed to sell the Washington, D.C., Red Cross headquarters complex to the Trump Library Foundation, raising a number of potentially thorny legal questions.
----
-Source: NPR Politics
-Headline: Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ
-Summary: Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state.
----
-Source: NPR Politics
-Headline: Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump
-Summary: Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys.
----
-Source: NPR Politics
-Headline: Trump upended education in America. What can a new Congress do about it?
-Summary: Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.
----
-Source: NPR Politics
-Headline: Trump has transformed government's oversight offices. Ethics groups sound the alarm
-Summary: Traditionally known as nonpartisan internal watchdogs, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government.
 ---
