@@ -1,32 +1,32 @@
 [
   {
-    "headline": "Temporary Ceasefire Enacted in Ukraine",
-    "event": "Russia and Ukraine initiated a temporary holiday ceasefire while exchanging reports of minor localized violations.",
-    "context": "The temporary pause follows extended combat operations since the onset of Russia's full-scale invasion of Ukraine in 2022.",
-    "scope": "Active military personnel along the frontline and civilian populations across Ukraine."
+    "headline": "Russia-Ukraine Temporary Ceasefire Enacted",
+    "event": "A three-day temporary Christmas ceasefire between Russian and Ukrainian armed forces began alongside reported violations from both sides.",
+    "context": "The pause in hostilities follows nearly three years of continuous combat operations between the two nations.",
+    "scope": "Military personnel on the front line and civilians in border regions are directly affected."
   },
   {
-    "headline": "US-China Trade Truce Extended",
-    "event": "The United States and China agreed to extend their bilateral trade truce for an additional six months, maintaining lower tariff rates.",
-    "context": "The extension follows economic friction between the two nations regarding tech export controls and supply chains for critical rare earth minerals.",
-    "scope": "Global manufacturing sectors, international trade networks, and commercial consumers in the United States and China."
+    "headline": "US Restricts China Semiconductor Access",
+    "event": "The United States enacted legislation restricting China's acquisition of advanced computing microchips while extending a broader bilateral trade truce for six months.",
+    "context": "The policy follows ongoing economic competition and regulatory restrictions targeting critical technology and rare earth element supply chains.",
+    "scope": "Global semiconductor manufacturers, international trade networks, and electronics supply chains are directly affected."
   },
   {
-    "headline": "Fatal Bombing at Pakistan Funeral",
-    "event": "A suicide attack at a funeral in Khyber Pakhtunkhwa province, Pakistan, killed at least 27 people and wounded 20 others.",
-    "context": "Northwestern Pakistan has experienced ongoing militant violence and targeted attacks in recent years.",
-    "scope": "Local residents, emergency responders, and community members in Khyber Pakhtunkhwa, Pakistan."
+    "headline": "Suicide Attack Kills 27 in Pakistan",
+    "event": "A suicide bomber detonated explosives at a funeral in northwestern Pakistan, killing 27 people and injuring approximately 20 others.",
+    "context": "The region has experienced periodic militant insurgencies and targeted violent attacks against public gatherings.",
+    "scope": "The casualties, surviving victims, and local residents in northwestern Pakistan are directly affected."
   },
   {
-    "headline": "Taliban Bans Female Polio Vaccinators",
-    "event": "The Taliban administration decreed that female healthcare workers are prohibited from administering polio vaccines in Afghanistan.",
-    "context": "The directive aligns with a series of restrictions imposed on female public employment and education since the Taliban regained power in 2021.",
-    "scope": "Female healthcare workers and pediatric populations requiring polio immunizations across Afghanistan."
+    "headline": "UN Names Temporary Female Leader",
+    "event": "The United Nations designated Catherine Pollard as its Secretary-General for a temporary two-month term.",
+    "context": "The role of UN Secretary-General has been held exclusively by male candidates since the establishment of the organization in 1945.",
+    "scope": "The administrative governance of the 193 United Nations member states is directly affected."
   },
   {
-    "headline": "SpaceX Restricts Ukrainian Satellite Speeds",
-    "event": "SpaceX restricted Starlink satellite internet speeds in Ukraine, citing unauthorized military drone integration.",
-    "context": "Starlink has served as critical communication infrastructure for Ukrainian military and civilian services since early 2022.",
-    "scope": "Defense personnel, frontline operators, and communications infrastructure reliant on Starlink in Ukraine."
+    "headline": "Canada Issues Digital Banking Advisory",
+    "event": "Canadian officials advised residents to hold physical currency following warnings regarding potential cyber-attacks on digital banking systems.",
+    "context": "Critical national infrastructure faces elevated risk profiles from potential cyber threats targeting financial network stability.",
+    "scope": "Canadian banking institutions and retail consumers nationwide are directly affected."
   }
 ]
