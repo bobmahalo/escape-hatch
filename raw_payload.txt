@@ -1,30 +1,46 @@
 Source: BBC World
-Headline: Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it
-Summary: Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.
+Headline: Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire
+Summary: His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
 ---
 Source: BBC World
-Headline: 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins
-Summary: Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
+Headline: Finland accuses Russia of new airspace violation, days after shooting down suspected missile
+Summary: Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
 ---
 Source: BBC World
-Headline: China warns of global economic chaos over US chip law
-Summary: Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
+Headline: Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC
+Summary: The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
 ---
 Source: BBC World
-Headline: US storms leave over 200,000 without power and travel disrupted on Christmas Day
-Summary: The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.
+Headline: Hezbollah protests hit airport again after Christmas pause in Beirut
+Summary: Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.
 ---
 Source: BBC World
-Headline: Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
-Summary: The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.
+Headline: Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria
+Summary: The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.
 ---
 Source: BBC World
-Headline: Demand for cash jumps in Canada after cyber-attack warning
-Summary: Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.
+Headline: Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return
+Summary: Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.
 ---
 Source: BBC World
-Headline: South African influencer Sbahle Mpisane, 33, found dead in Johannesburg
-Summary: Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.
+Headline: Boko Haram kills 56 Chad soldiers near Niger border, army says
+Summary: The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
+---
+Source: NPR World
+Headline: Israeli fire kills at least 4 people in Gaza, and other Mideast news
+Summary: Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.
+---
+Source: NPR World
+Headline: UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list
+Summary: UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.
+---
+Source: NPR World
+Headline: Boko Haram attack kills dozens of Chadian soldiers
+Summary: Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.
+---
+Source: NPR World
+Headline: Russia hits Kyiv with missiles after Christmas truce ends
+Summary: Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.
 ---
 Source: NPR World
 Headline: Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message
@@ -38,21 +54,17 @@ Source: NPR World
 Headline: Catherine Pollard to become first female UN secretary general, but only temporarily
 Summary: The UN names its first female Secretary-General — but only for two months.
 ---
-Source: NPR World
-Headline: Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel
-Summary: In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos "airport."
+Source: NPR Politics
+Headline: Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028
+Summary: 
 ---
-Source: NPR World
-Headline: Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations
-Summary: The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day. Two more 48-hour ceasefires are planned for New Year's and Orthodox Christmas.
+Source: NPR Politics
+Headline: Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire
+Summary: The 119th Congress ends with a unanimous passage of a chips export bill and marks the close for the notable legislative careers of Rep. Nancy Pelosi (D-Calif.) and Sen. Mitch McConnell (R-Ky.).
 ---
-Source: NPR World
-Headline: Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia
-Summary: Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.
----
-Source: NPR World
-Headline: Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan
-Summary: A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.
+Source: NPR Politics
+Headline: Ahead of 2028, Vance navigates the VP trap
+Summary: It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.
 ---
 Source: NPR Politics
 Headline: Trump says he will sign a bill curbing China's access to advanced U.S. computing chips
@@ -69,16 +81,4 @@ Summary: With the presidential election kick-off looming and a significant midte
 Source: NPR Politics
 Headline: U.S. and China agree to extend their trade truce for 6 months
 Summary: The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.
----
-Source: NPR Politics
-Headline: Red Cross HQ deal puts Trump's presidential library foundation in the spotlight
-Summary: Presidential library foundations do not have to disclose their donors. Democrats have many questions about Trump's foundation, and are poised to use their oversight powers to press for answers.
----
-Source: NPR Politics
-Headline: Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II
-Summary: Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.
----
-Source: NPR Politics
-Headline: Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel
-Summary: Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.
 ---
