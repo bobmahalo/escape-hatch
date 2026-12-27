@@ -1,32 +1,32 @@
 [
   {
-    "headline": "US-China Trade Truce Extended Six Months",
-    "event": "The United States and China agreed to extend their bilateral trade truce for six months, maintaining current tariff levels and export regulations.",
-    "context": "The agreement follows ongoing trade disputes regarding access to advanced technological components and critical raw materials such as rare earth elements.",
-    "scope": "Global technology supply chains, international manufacturing sectors, and commercial import-export entities in both nations."
+    "headline": "Israeli Strike Kills Hezbollah Commander",
+    "event": "An Israeli military airstrike near Beirut killed a senior Hezbollah military commander.",
+    "context": "The action follows recent leadership changes in Israel and ongoing cross-border military engagements with Hezbollah in Lebanon.",
+    "scope": "Directly impacts military personnel and civilian populations in the Israel-Lebanon border region."
   },
   {
-    "headline": "Russia Resumes Missile Strikes on Kyiv",
-    "event": "Russian military forces launched missile strikes against Kyiv following the expiration of a Christmas ceasefire, killing one person and disrupting municipal water supplies.",
-    "context": "The attack continues a broader military campaign targeting urban utility infrastructure and military targets across Ukraine.",
-    "scope": "Civilian populations in Kyiv experiencing utility disruptions and local municipal infrastructure networks."
+    "headline": "Congo Ebola Outbreak Reaches 14,000 Cases",
+    "event": "The Democratic Republic of the Congo reported 14,001 confirmed Ebola cases and 7,066 deaths since May.",
+    "context": "The outbreak was officially declared by health authorities in May following sustained viral transmission.",
+    "scope": "Statistically affects residents of the Democratic Republic of the Congo and regional healthcare infrastructures."
   },
   {
-    "headline": "Boko Haram Kills 56 Chadian Soldiers",
-    "event": "An attack by Boko Haram militants near the Niger border resulted in the deaths of 56 Chadian armed forces personnel.",
-    "context": "The event occurs within a sustained pattern of cross-border insurgent violence in the Lake Chad basin region.",
-    "scope": "Military personnel deployed in the Lake Chad region and populations residing near the Chad-Niger border."
+    "headline": "Serbia Holds Presidential Election Post-Vucic",
+    "event": "Citizens in Serbia voted in a presidential election following the collapse of the Vucic administration.",
+    "context": "Mass demonstrations led by student groups ended 14 years of rule by Aleksandar Vucic's party after fatal industrial explosions.",
+    "scope": "Directly affects the political governance and general population of Serbia."
   },
   {
-    "headline": "Hezbollah Protests Block Beirut Airport Access",
-    "event": "Demonstrators affiliated with Hezbollah established road blockades on primary transit routes serving Beirut's international airport.",
-    "context": "The blockades represent a renewed escalation in political friction between Hezbollah leadership and the Lebanese central government.",
-    "scope": "Air travelers, commercial aviation operators, and ground transport networks in the Beirut metropolitan area."
+    "headline": "United States Signals Pressure on Cuba",
+    "event": "United States officials cited military activity and discussed potential military action regarding Cuba.",
+    "context": "The statements follow heightened bilateral diplomatic friction and internal economic instability within Cuba.",
+    "scope": "Affects government officials, defense forces, and civilian populations in Cuba and the United States."
   },
   {
-    "headline": "UN Names First Interim Female Leader",
-    "event": "The United Nations designated Catherine Pollard to serve as Secretary-General for a two-month temporary period.",
-    "context": "The short-term appointment occurs under United Nations administrative protocols for executive transition management.",
-    "scope": "Administrative leadership and global operational oversight within the United Nations organization."
+    "headline": "Cameroon Stadium Crowd Crush Kills 20",
+    "event": "A crowd crush at a concert venue entrance in Cameroon killed more than 20 people.",
+    "context": "Surging crowds at venue entry points led to trampling incidents before a scheduled performance.",
+    "scope": "Directly impacts the victims, venue operators, and public safety authorities in Cameroon."
   }
 ]
