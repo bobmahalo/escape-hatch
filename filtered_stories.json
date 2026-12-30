@@ -1,32 +1,32 @@
 [
   {
-    "headline": "United States Conducts Airstrikes in Cuba",
-    "event": "The United States military launched precision strikes destroying a naval shipyard and drone facility in Havana, Cuba.",
-    "context": "The executive branch cited security risks from military stockpiles to justify intervention under historic regional policy doctrines.",
-    "scope": "The action directly impacts Cuban military infrastructure, international diplomatic standing, and security dynamics across the Americas."
+    "headline": "United States Conducts Strikes in Cuba",
+    "event": "The United States military executed strikes against a shipyard facility in Havana, Cuba.",
+    "context": "The action follows allegations regarding foreign military capabilities and ongoing political antagonism between the two nations.",
+    "scope": "The military action directly affects diplomatic relations between Washington and Havana and alters security policy across the Western Hemisphere."
   },
   {
-    "headline": "Singapore Charges Firm Over Semiconductor Smuggling",
-    "event": "Singaporean law enforcement filed criminal charges against technology company Megaspeed for illicit transfers of Nvidia artificial intelligence chips.",
-    "context": "The prosecution follows heightened global regulatory enforcement surrounding trade controls on advanced semiconductor technology.",
-    "scope": "The charges directly affect Megaspeed operational personnel and compliance obligations across international technology supply chains."
+    "headline": "Russia and Ukraine Begin Temporary Ceasefire",
+    "event": "Russia and Ukraine initiated a 48-hour ceasefire scheduled to last through January 1.",
+    "context": "The temporary agreement follows escalating military strikes conducted by both combatants leading up to the New Year.",
+    "scope": "The pause in active hostilities directly impacts combatants and civilian populations along the frontline."
   },
   {
-    "headline": "Ukraine Strikes Russian Territory With Domestic Missiles",
-    "event": "Ukrainian forces executed strikes inside Russia using domestically manufactured ballistic and cruise missiles.",
-    "context": "The attack represents the operational deployment of Ukraine's self-funded strategic missile production program.",
-    "scope": "The strike directly impacts Russian defense installations and alters military logistical operations along the eastern European conflict line."
+    "headline": "Mass Casualty Attack Occurs in Mozambique",
+    "event": "Armed assailants killed more than 30 Christians in an attack in Mozambique.",
+    "context": "The incident occurs within a broader pattern of persistent violent insurgency affecting northern regions of the country.",
+    "scope": "The violence directly impacts local religious communities and resident populations in the targeted region."
   },
   {
-    "headline": "Student Candidate Wins Serbian Presidential Election",
-    "event": "Student List candidate Radomir Sai\u010di\u0107 secured 83.7 percent of the vote in the Serbian presidential election, according to preliminary monitoring data.",
-    "context": "The voting outcome follows sustained youth-led political campaigning challenging the existing national government structure.",
-    "scope": "The transition directly alters state governance and public policy administration for the population of Serbia."
+    "headline": "Snapchat Owner Agrees to Settlement",
+    "event": "Snap Inc. agreed to pay up to $500 million to settle a child safety lawsuit in the United States.",
+    "context": "Technology firms face increased legal and regulatory actions concerning adolescent platform usage and safety protocols.",
+    "scope": "The agreement impacts teenage platform users in designated US states through implementation of mandatory usage limits."
   },
   {
-    "headline": "Cameroon Stadium Crowd Crush Kills 21",
-    "event": "Twenty-one people died during a crowd crush at a musical performance inside the Ngoa-Ekelle military stadium in Cameroon.",
-    "context": "Government officials reported that public attendance at the venue vastly exceeded its authorized physical capacity.",
-    "scope": "The casualties directly affect the families of the deceased, injured concertgoers, and the event organizers detained by police."
+    "headline": "Water Returns to Iraq Central Marshes",
+    "event": "Water levels began recovering in Iraq's central marshes following five consecutive years of drought.",
+    "context": "Multi-year climate and water access crises previously forced the displacement of human populations and livestock from the region.",
+    "scope": "The environmental shift directly enables the repopulation of returning families, livestock herds, and native aquatic species."
   }
 ]
