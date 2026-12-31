@@ -1,30 +1,48 @@
 Source: BBC World
-Headline: Second 48-hour ceasefire between Ukraine and Russia takes effect
-Summary: The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+Headline: At least 31 dead and dozens missing after avalanche buries Kashmir village
+Summary: Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.
 ---
 Source: BBC World
-Headline: Cuba 'will not kneel before the empire', President Díaz-Canel says
-Summary: The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
+Headline: Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
+Summary: Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.
 ---
 Source: BBC World
-Headline: Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
-Summary: The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
+Headline: Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way
+Summary: The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
+
+The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.
 ---
 Source: BBC World
-Headline: Boss of Gucci owner apologises after saying they 'milk' big spenders like cows
-Summary: Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
+Headline: 'The toughest year for Cubans' - BBC reports from Havana
+Summary: The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.
 ---
 Source: BBC World
-Headline: Snapchat owner agrees to pay up to $500m in US child safety settlement
-Summary: The firm said it would introduce features such as daily screen-time limits to teens in some US states.
+Headline: Trump signs legislation to ban Chinese cars from US market
+Summary: The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
 ---
 Source: BBC World
-Headline: Bishop says more than 30 Christians beheaded in Mozambique
-Summary: The latest attacks have drawn condemnation from countries around the world.
+Headline: Actor sues over Grand Theft Auto 6 character's resemblance to him
+Summary: George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.
 ---
 Source: BBC World
-Headline: Bonding at Bite Club: The shark attack survivor group you hope to never join
-Summary: Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.
+Headline: Tour bus crashes in Turkey, killing 23 and injuring 25
+Summary: The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.
+---
+Source: NPR World
+Headline: In Greece, efforts grow to revive the craft of traditional wooden boat-building
+Summary: The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.
+---
+Source: NPR World
+Headline: California storm disrupts New Year's plans. And, missed chances to investigate Epstein
+Summary: A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.
+---
+Source: NPR World
+Headline: India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir
+Summary: At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.
+---
+Source: NPR World
+Headline: Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners
+Summary: Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.
 ---
 Source: NPR World
 Headline: Greetings from Iraq's central marshes, where water is returning after drought
@@ -38,21 +56,17 @@ Source: NPR World
 Headline: Trump promises a 'free Cuba' at meeting of Latin American allies
 Summary: President Trump vowed to "drive Communism out of our hemisphere," at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.
 ---
-Source: NPR World
-Headline: Experts challenge Trump's claims about Cuba's drone program after U.S. strike
-Summary: President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.
+Source: NPR Politics
+Headline: 2026 was the year that AI became impossible to ignore
+Summary: From AI agents going "rogue" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.
 ---
-Source: NPR World
-Headline: Five moments that defined the U.S.-Cuba relationship
-Summary: Trump's strikes in Havana takes the U.S. and Cuba relationship "back to the early 60s" era of military conflict, historian says
+Source: NPR Politics
+Headline: Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows
+Summary: A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.
 ---
-Source: NPR World
-Headline: Historian shares what Cubans want for the island's future
-Summary: NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future.
----
-Source: NPR World
-Headline: UN Condemns U.S. Strikes while Miami cheers
-Summary: International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.
+Source: NPR Politics
+Headline: With few federal or state rules on kratom, counties make their own
+Summary: Several counties in New York have passed or are considering banning the sale of the highly addictive drug kratom. The federal government and the state both have restrictions on some — but not all — forms of the drug.
 ---
 Source: NPR Politics
 Headline: Trump promises a 'free Cuba' at meeting of Latin American allies
@@ -69,16 +83,4 @@ Summary: Trump's strikes in Havana takes the U.S. and Cuba relationship "back to
 Source: NPR Politics
 Headline: How the social safety net has shrunk under Trump
 Summary: Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.
----
-Source: NPR Politics
-Headline: A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve
-Summary: The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats.
----
-Source: NPR Politics
-Headline: Over 1,000 small businesses ask new Democrat-led Congress for tariff relief
-Summary: More than 1,000 small businesses have signed a letter to Democrats who will lead the next Congress to ask for relief from Trump administration tariffs.
----
-Source: NPR Politics
-Headline: Colorado's lone GOP congressional win could offer insight for future campaigns
-Summary: Colorado's delegation will have just one Republican member in the new Congress. Rep. Jeff Hurd's reelection win offers a potential road map for his party's future campaigns.
 ---
