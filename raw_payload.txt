@@ -1,32 +1,42 @@
 Source: BBC World
-Headline: At least 31 dead and dozens missing after avalanche buries Kashmir village
-Summary: Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.
+Headline: Kashmir villagers tell BBC they dug for avalanche survivors for days
+Summary: Local people were left to search for survivors on their own as mobile networks were down and roads blocked.
 ---
 Source: BBC World
-Headline: Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
-Summary: Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.
+Headline: Inside Havana shipyard targeted by US strikes
+Summary: BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.
 ---
 Source: BBC World
-Headline: Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way
-Summary: The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
-
-The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.
+Headline: Cuba says drones targeted in US strikes were for 'defensive' use
+Summary: The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.
 ---
 Source: BBC World
-Headline: 'The toughest year for Cubans' - BBC reports from Havana
-Summary: The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.
+Headline: Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say
+Summary: There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
 ---
 Source: BBC World
-Headline: Trump signs legislation to ban Chinese cars from US market
-Summary: The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
+Headline: 'Every step we take is a victory': One year on from deadly Swiss ski resort fire
+Summary: As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
 ---
 Source: BBC World
-Headline: Actor sues over Grand Theft Auto 6 character's resemblance to him
-Summary: George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.
+Headline: Staff temporarily pulled out of UK embassy in Iran, says Foreign Office
+Summary: US President Donald Trump has said there was "nothing imminent" planned against Iran following reports he was considering renewed strikes against the country.
 ---
 Source: BBC World
-Headline: Tour bus crashes in Turkey, killing 23 and injuring 25
-Summary: The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.
+Headline: In pictures: World rings in new year with spectacular celebrations
+Summary: People around the world ushered in 2027 with a riot of colour - see some of the best pictures.
+---
+Source: NPR World
+Headline: Trump weighs new attacks on Iran. And, what the world can expect for the year ahead
+Summary: There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.
+---
+Source: NPR World
+Headline: Pope urges peace and salvation for world dominated by 'worship of power'
+Summary: Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the "worship of power" and thirst for technological progress.
+---
+Source: NPR World
+Headline: The year ahead: What the world can expect in 2027
+Summary: 2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?
 ---
 Source: NPR World
 Headline: In Greece, efforts grow to revive the craft of traditional wooden boat-building
@@ -44,17 +54,25 @@ Source: NPR World
 Headline: Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners
 Summary: Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.
 ---
-Source: NPR World
-Headline: Greetings from Iraq's central marshes, where water is returning after drought
-Summary: After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.
+Source: NPR Politics
+Headline: Trump's Cuba strikes come at the end of a whirlwind year on the global stage
+Summary: President Trump returned to office promising to stop foreign adventures and put America first, but his second term has increasingly been defined by the projection of U.S. military power abroad.
 ---
-Source: NPR World
-Headline: Lawmakers question Cuba's drone threat. And, Trump's D.C. projects
-Summary: Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.
+Source: NPR Politics
+Headline: EPA head to serve as acting U.S. ambassador to the U.N.
+Summary: President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats.
 ---
-Source: NPR World
-Headline: Trump promises a 'free Cuba' at meeting of Latin American allies
-Summary: President Trump vowed to "drive Communism out of our hemisphere," at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.
+Source: NPR Politics
+Headline: California high court rejects governor's request to commute hundreds of death row sentences
+Summary: The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.
+---
+Source: NPR Politics
+Headline: Federal panel approves Trump's D.C. golf course plans and advances other pet projects
+Summary: A Trump-friendly planning commission approved his D.C. golf course and advanced other projects in a rare New Year's Eve session. But some of the controversial projects are still blocked by a judge.
+---
+Source: NPR Politics
+Headline: A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects
+Summary: The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.
 ---
 Source: NPR Politics
 Headline: 2026 was the year that AI became impossible to ignore
@@ -63,24 +81,4 @@ Summary: From AI agents going "rogue" to record-breaking mega-listings of AI com
 Source: NPR Politics
 Headline: Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows
 Summary: A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.
----
-Source: NPR Politics
-Headline: With few federal or state rules on kratom, counties make their own
-Summary: Several counties in New York have passed or are considering banning the sale of the highly addictive drug kratom. The federal government and the state both have restrictions on some — but not all — forms of the drug.
----
-Source: NPR Politics
-Headline: Trump promises a 'free Cuba' at meeting of Latin American allies
-Summary: President Trump vowed to "drive Communism out of our hemisphere," at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.
----
-Source: NPR Politics
-Headline: Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba
-Summary: NPR's Leila Fadel asks Democratic Sen. Mark Warner of Virginia, incoming chair of the Senate Intelligence Committee, about the Trump administration's justification for striking Cuba.
----
-Source: NPR Politics
-Headline: Five moments that defined the U.S.-Cuba relationship
-Summary: Trump's strikes in Havana takes the U.S. and Cuba relationship "back to the early 60s" era of military conflict, historian says
----
-Source: NPR Politics
-Headline: How the social safety net has shrunk under Trump
-Summary: Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.
 ---
